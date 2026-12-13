@@ -1,0 +1,22 @@
+[Unit]
+Description=Spences API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=spences
+WorkingDirectory=/opt/spences/current
+ExecStart=/opt/spences/current/CoreAPI.Api
+EnvironmentFile=/etc/spences/api.env
+Restart=always
+RestartSec=5
+SyslogIdentifier=spences-api
+KillSignal=SIGINT
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/var/lib/spences
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "vVCY3oh3GZA=",
+  "success": true,
+  "projectFilePath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Application/CoreAPI.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/sandy/.nuget/packages/microsoft.entityframeworkcore/10.0.16/microsoft.entityframeworkcore.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.16/microsoft.entityframeworkcore.abstractions.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.16/microsoft.entityframeworkcore.analyzers.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.caching.abstractions/10.0.16/microsoft.extensions.caching.abstractions.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.caching.memory/10.0.16/microsoft.extensions.caching.memory.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.configuration/10.0.16/microsoft.extensions.configuration.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.configuration.abstractions/10.0.16/microsoft.extensions.configuration.abstractions.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.configuration.binder/10.0.16/microsoft.extensions.configuration.binder.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.16/microsoft.extensions.dependencyinjection.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.16/microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.logging/10.0.16/microsoft.extensions.logging.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.16/microsoft.extensions.logging.abstractions.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.options/10.0.16/microsoft.extensions.options.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.options.configurationextensions/10.0.16/microsoft.extensions.options.configurationextensions.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.options.dataannotations/10.0.16/microsoft.extensions.options.dataannotations.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.extensions.primitives/10.0.16/microsoft.extensions.primitives.10.0.16.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.netcore.app.runtime.linux-x64/10.0.12/microsoft.netcore.app.runtime.linux-x64.10.0.12.nupkg.sha512",
+    "/home/sandy/.nuget/packages/microsoft.aspnetcore.app.runtime.linux-x64/10.0.12/microsoft.aspnetcore.app.runtime.linux-x64.10.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,172 @@
+2026-12-12 08:55:44.411 +05:30 [DBG]  Hosting starting
+2026-12-12 08:55:44.637 +05:30 [INF]  Now listening on: http://127.0.0.1:5100
+2026-12-12 08:55:44.638 +05:30 [INF]  Application started. Press Ctrl+C to shut down.
+2026-12-12 08:55:44.639 +05:30 [INF]  Hosting environment: Development
+2026-12-12 08:55:44.639 +05:30 [INF]  Content root path: /home/sandy/Project/Spences/CoreAPI/src/CoreAPI.Api
+2026-12-12 08:55:44.639 +05:30 [DBG]  Hosting started
+2026-12-12 08:55:53.881 +05:30 [INF] 62dab9bdcc4645558b235b38854545e5 HTTP POST /api/auth/otp responded 404 in 522.5572 ms
+2026-12-12 08:55:57.680 +05:30 [INF] 2763d65579994830b6dd60122620c560 HTTP POST /api/auth/otp responded 404 in 71.0826 ms
+2026-12-12 08:56:44.584 +05:30 [INF]  Removed 10 old OTP codes
+2026-12-12 09:08:03.282 +05:30 [INF] 3a1f7ac47ece49158f66f20c0169eab9 HTTP POST /api/auth/otp responded 404 in 31.2215 ms
+2026-12-12 09:18:18.459 +05:30 [DBG] 2b7dac9a237444c9a6937398518d0e27 Running health checks
+2026-12-12 09:18:18.464 +05:30 [DBG] 2b7dac9a237444c9a6937398518d0e27 Health check processing with combined status "Healthy" completed after 3.1737ms
+2026-12-12 09:18:18.466 +05:30 [DBG] 2b7dac9a237444c9a6937398518d0e27 HTTP GET /health responded 200 in 10.9992 ms
+2026-12-12 09:18:18.476 +05:30 [INF] c3a629c4efcc48428d94aa39b916eae7 HTTP POST /api/auth/otp responded 404 in 1.9942 ms
+2026-12-12 09:18:57.942 +05:30 [DBG] 078a802ed4fd46f7adab5b6b61d28ac8 Running health checks
+2026-12-12 09:18:57.942 +05:30 [DBG] 078a802ed4fd46f7adab5b6b61d28ac8 Health check processing with combined status "Healthy" completed after 0.8444ms
+2026-12-12 09:18:57.942 +05:30 [DBG] 078a802ed4fd46f7adab5b6b61d28ac8 HTTP GET /health responded 200 in 1.7249 ms
+2026-12-12 16:16:51.224 +05:30 [INF] ad97c9353592407b994107e5c21fcb94 HTTP POST /api/auth/otp responded 404 in 62.9117 ms
+2026-12-12 16:16:51.608 +05:30 [INF] e00e5d2adb2a4168b20ea09e350182de OTP emailed to d***@example.com for "Register" (mobile ******3210)
+2026-12-12 16:16:51.665 +05:30 [INF] e00e5d2adb2a4168b20ea09e350182de HTTP POST /api/auth/otp responded 200 in 9173.5129 ms
+2026-12-12 16:17:36.841 +05:30 [INF] babb80d39c6a4fa4b08afad9521fdb3b HTTP POST /api/auth/otp responded 409 in 119.8553 ms
+2026-12-12 16:17:51.621 +05:30 [INF] 3ecc0517542f4d9c98ea8110b814f4f4 OTP emailed to s***@gmail.com for "Login" (mobile ******7345)
+2026-12-12 16:17:51.623 +05:30 [INF] 3ecc0517542f4d9c98ea8110b814f4f4 HTTP POST /api/auth/otp responded 200 in 4698.6226 ms
+2026-12-12 16:18:14.455 +05:30 [INF] c5605e80c1e54f2bb734c3d5a23d6ac7 Login success for user 2
+2026-12-12 16:18:14.746 +05:30 [INF] c5605e80c1e54f2bb734c3d5a23d6ac7 HTTP POST /api/auth/login responded 200 in 777.8427 ms
+2026-12-12 16:18:16.297 +05:30 [INF] 21feea1b6e05468888da63133c1d4469 HTTP GET /api/records responded 200 in 973.6852 ms
+2026-12-12 16:18:34.701 +05:30 [INF] ca2bc872bb6e4c1699f1f395e3fb673f HTTP GET /api/records responded 200 in 15.0689 ms
+2026-12-12 16:18:36.008 +05:30 [INF] c08c9a8fcac541cb941c58d8056fd535 HTTP GET /api/records responded 200 in 16.6290 ms
+2026-12-12 16:20:49.435 +05:30 [INF] 0d25ef7f14904627807acadc971fec6a HTTP GET /api/records responded 200 in 4.2044 ms
+2026-12-12 16:20:52.771 +05:30 [INF] 646fb893ad694302ae1afab1c0421264 HTTP GET /api/records responded 200 in 7.4055 ms
+2026-12-12 16:49:25.800 +05:30 [INF] 9a7b44b7535b4357bfed09e8ddb40b31 HTTP POST /api/auth/logout responded 204 in 12.3427 ms
+2026-12-12 16:49:33.352 +05:30 [INF] 7c33149d55fb413fb924902f9b63e9dd OTP emailed to s***@gmail.com for "Login" (mobile ******7345)
+2026-12-12 16:49:33.353 +05:30 [INF] 7c33149d55fb413fb924902f9b63e9dd HTTP POST /api/auth/otp responded 200 in 5154.4431 ms
+2026-12-12 16:49:54.993 +05:30 [INF] 3ce66fef8e9849a2b622e0e1bb75d563 Login success for user 2
+2026-12-12 16:49:54.994 +05:30 [INF] 3ce66fef8e9849a2b622e0e1bb75d563 HTTP POST /api/auth/login responded 200 in 153.4074 ms
+2026-12-12 16:49:55.097 +05:30 [INF] c94f8d14fc2b4315a5c8ea3747ce3516 HTTP GET /api/records responded 200 in 4.5011 ms
+2026-12-12 16:50:10.369 +05:30 [INF] 1631bbcf1f774ac88290b83d5afa5496 HTTP GET /api/records responded 200 in 4.7845 ms
+2026-12-12 16:50:13.379 +05:30 [INF] 1386cdc386304a95a98b18ec1062ff21 HTTP GET /api/records responded 200 in 19.8620 ms
+2026-12-12 16:50:15.024 +05:30 [INF] b3543cc7a6924c12b4f3c20601b61a5a HTTP GET /api/records responded 200 in 5.4669 ms
+2026-12-12 16:50:18.337 +05:30 [INF] a49b1a372d444f2d845032c9ef342d12 HTTP GET /api/items responded 200 in 152.8825 ms
+2026-12-12 16:50:24.941 +05:30 [INF] 8a844d120d114f72990ef24681f49d7f HTTP GET /api/records responded 200 in 4.9738 ms
+2026-12-12 16:50:27.510 +05:30 [INF] 637bb673dddc4a1baf88cb146b6b7cc7 HTTP GET /api/records responded 200 in 5.7307 ms
+2026-12-12 16:51:05.771 +05:30 [INF] 9851c80da4724792bf1024e357e2cd21 User 2 created record 2 in home:electric
+2026-12-12 16:51:06.166 +05:30 [INF] 9851c80da4724792bf1024e357e2cd21 HTTP POST /api/records responded 201 in 1085.7324 ms
+2026-12-12 16:51:28.448 +05:30 [INF] 6b29c1afed9544ee845fbe1fa86e9201 HTTP GET /api/items responded 200 in 6.2947 ms
+2026-12-12 16:51:31.055 +05:30 [INF] 52b78a5da8e946f1a1fb6f0224b19170 HTTP GET /api/records responded 200 in 6.4035 ms
+2026-12-12 16:51:42.277 +05:30 [INF] 41c30d406a854a1996df4ddd5a4f1769 HTTP GET /api/records responded 200 in 4.2994 ms
+2026-12-12 16:51:44.850 +05:30 [INF] d88011444c5a4aaf974ecb15f218b9c1 HTTP GET /api/records responded 200 in 4.5403 ms
+2026-12-12 16:51:51.404 +05:30 [INF] 6380cb6bc3b14335bf17b2c4065e761c HTTP GET /api/records responded 200 in 22.7956 ms
+2026-12-12 16:51:53.423 +05:30 [INF] ae4f2686875a4d56a40bf2c2776f5d74 HTTP GET /api/records responded 200 in 3.9420 ms
+2026-12-12 16:51:59.573 +05:30 [INF] 1d4e80fcee6a4b7c90275eda1c10e1c3 HTTP GET /api/items responded 200 in 10.3337 ms
+2026-12-12 16:52:00.389 +05:30 [INF] 012f1873e82045bbbddb694eb42c3054 HTTP GET /api/records responded 200 in 6.9677 ms
+2026-12-12 16:52:13.716 +05:30 [INF] 4c6bb6bb4ed84b7e90f68e1b8e400f24 HTTP GET /api/records responded 200 in 5.7953 ms
+2026-12-12 16:52:19.945 +05:30 [INF] b1ffb6cc085e4a3d88b012a2894e3fcd HTTP GET /api/records responded 200 in 4.3952 ms
+2026-12-12 16:52:23.203 +05:30 [INF] 1a6e9072c5f7449096182145cf28bdd1 HTTP GET /api/records responded 200 in 3.7917 ms
+2026-12-12 16:52:44.566 +05:30 [INF] 838f8b9f73f044718dd61a73f4255a7b HTTP POST /api/auth/logout responded 204 in 2.6034 ms
+2026-12-12 16:53:04.281 +05:30 [INF] 2e8ef265549a48548dcdacbbc2d07162 HTTP POST /api/auth/otp responded 409 in 4.5279 ms
+2026-12-12 16:53:33.257 +05:30 [INF] 6c7a4630f6f248849cd689b50ee4782c OTP emailed to s***@gmail.com for "Register" (mobile ******6543)
+2026-12-12 16:53:33.258 +05:30 [INF] 6c7a4630f6f248849cd689b50ee4782c HTTP POST /api/auth/otp responded 200 in 4219.3959 ms
+2026-12-12 16:54:07.887 +05:30 [INF] 36658602a04c4d83ad82ebbfbd5af223 Registered user 3
+2026-12-12 16:54:07.888 +05:30 [INF] 36658602a04c4d83ad82ebbfbd5af223 HTTP POST /api/auth/register responded 200 in 520.4815 ms
+2026-12-12 16:54:07.934 +05:30 [INF] 14e320d437164c7e911c1c014e886204 HTTP GET /api/records responded 200 in 3.7041 ms
+2026-12-12 17:53:51.567 +05:30 [INF] eddbfd7de4bb4ae286cddffd6b100497 HTTP GET /api/records responded 200 in 42.3946 ms
+2026-12-12 17:53:57.965 +05:30 [INF] d9725b82c8574700a41652e8654668dc HTTP GET /api/records responded 200 in 1.0909 ms
+2026-12-12 17:54:58.488 +05:30 [INF] b86832bc68644af18fffb03655eb81ec HTTP GET /api/records responded 200 in 1.3868 ms
+2026-12-12 17:55:13.065 +05:30 [INF] 009fa7b0011d4d00b0d4eb6813fd2556 HTTP GET /api/records responded 200 in 5.0793 ms
+2026-12-12 18:43:55.676 +05:30 [INF] e3e1f737863b46aebfa0e530fa8b14c7 HTTP GET /api/records responded 200 in 5.1738 ms
+2026-12-12 22:02:18.184 +05:30 [INF] 45c7a9adb231408cbefd6eb4fc5feec0 HTTP GET /api/records responded 200 in 1331.6326 ms
+2026-12-12 22:02:26.768 +05:30 [INF] 2964bbfbe4894d47baaacb320fa0c6ed HTTP GET /api/records responded 200 in 441.3664 ms
+2026-12-12 22:02:31.330 +05:30 [INF] 5634a05d3d6a4e51ae5cd4942b32b864 HTTP POST /api/auth/logout responded 204 in 342.4359 ms
+2026-12-12 22:03:09.475 +05:30 [INF] 4a238b9b95d8451ca2c135bafa61218b OTP emailed to s***@gmail.com for "Login" (mobile ******7345)
+2026-12-12 22:03:09.602 +05:30 [INF] 4a238b9b95d8451ca2c135bafa61218b HTTP POST /api/auth/otp responded 200 in 9479.2916 ms
+2026-12-12 22:03:37.596 +05:30 [INF] eae05540fc3648f99ecd80abb4a33b59 Login success for user 2
+2026-12-12 22:03:38.118 +05:30 [INF] eae05540fc3648f99ecd80abb4a33b59 HTTP POST /api/auth/login responded 200 in 1595.8275 ms
+2026-12-12 22:03:38.522 +05:30 [INF] 28490cfb69934411969f3c7f886d3ea2 HTTP GET /api/records responded 200 in 217.8111 ms
+2026-12-12 22:03:40.803 +05:30 [INF] 9a0995047afb49cea275713f4af62605 HTTP GET /api/records responded 200 in 423.1971 ms
+2026-12-12 22:03:46.603 +05:30 [INF] c875afac1f434690b8b335ed87d3067c User 2 deleted record 2
+2026-12-12 22:03:46.651 +05:30 [INF] c875afac1f434690b8b335ed87d3067c HTTP DELETE /api/records/2 responded 204 in 2559.4759 ms
+2026-12-12 22:03:48.681 +05:30 [INF] b1c120d77b774442a102adcc78bffa37 HTTP GET /api/records responded 200 in 85.7889 ms
+2026-12-12 22:04:54.471 +05:30 [INF] 644684c8433642a791ed259df434bef1 User 2 created record 3 in home:vegetable
+2026-12-12 22:04:54.852 +05:30 [INF] 644684c8433642a791ed259df434bef1 HTTP POST /api/records responded 201 in 2487.2384 ms
+2026-12-12 22:06:04.385 +05:30 [INF] 922840257a3a40a1a3e527eb206c079c User 2 created record 4 in home:vegetable
+2026-12-12 22:06:04.385 +05:30 [INF] 922840257a3a40a1a3e527eb206c079c HTTP POST /api/records responded 201 in 298.0707 ms
+2026-12-12 22:07:56.863 +05:30 [INF] 49b63f5e18f349f5a7ad6bb95846c68c User 2 created record 5 in home:vegetable
+2026-12-12 22:07:56.864 +05:30 [INF] 49b63f5e18f349f5a7ad6bb95846c68c HTTP POST /api/records responded 201 in 182.3816 ms
+2026-12-12 22:09:00.031 +05:30 [INF] 60ab4306981f4ef099b024d9fda4e30d User 2 created record 6 in home:vegetable
+2026-12-12 22:09:00.097 +05:30 [INF] 60ab4306981f4ef099b024d9fda4e30d HTTP POST /api/records responded 201 in 953.0900 ms
+2026-12-12 22:09:53.060 +05:30 [INF] 42e4f56891874189af0df1a22d12c739 User 2 created record 7 in home:vegetable
+2026-12-12 22:09:53.077 +05:30 [INF] 42e4f56891874189af0df1a22d12c739 HTTP POST /api/records responded 201 in 188.4430 ms
+2026-12-12 22:10:02.533 +05:30 [INF] 4944db4e1af5477cadd367793a9114dc User 2 updated record 7
+2026-12-12 22:10:02.534 +05:30 [INF] 4944db4e1af5477cadd367793a9114dc HTTP PUT /api/records/7 responded 200 in 1048.4827 ms
+2026-12-12 22:31:36.145 +05:30 [INF] f126590b4a964db3bd87472c9f0008e7 HTTP GET /api/records responded 200 in 62.0271 ms
+2026-12-12 22:32:13.453 +05:30 [INF] f19056483996420eb8675840cee52100 HTTP GET /api/records responded 200 in 130.4350 ms
+2026-12-12 22:33:03.539 +05:30 [INF] 8147a13159314478918f9459619f2ceb User 2 created record 8 in home:fruit
+2026-12-12 22:33:03.586 +05:30 [INF] 8147a13159314478918f9459619f2ceb HTTP POST /api/records responded 201 in 295.5519 ms
+2026-12-12 22:33:33.278 +05:30 [INF] 1115b44d0d97431ca97910d6a4c5f255 HTTP GET /api/records responded 200 in 105.4427 ms
+2026-12-12 22:34:15.233 +05:30 [INF] 5d314a480e4742cead08da8ad916a6d3 User 2 created record 9 in home:milk
+2026-12-12 22:34:15.248 +05:30 [INF] 5d314a480e4742cead08da8ad916a6d3 HTTP POST /api/records responded 201 in 161.1697 ms
+2026-12-12 22:34:36.501 +05:30 [INF] 5b8579ba68a4441f8cc2bafa40ab6621 User 2 updated record 9
+2026-12-12 22:34:36.502 +05:30 [INF] 5b8579ba68a4441f8cc2bafa40ab6621 HTTP PUT /api/records/9 responded 200 in 143.3386 ms
+2026-12-12 22:37:32.133 +05:30 [INF] 4c7814240b244840bce08c1cc2a936a1 HTTP GET /api/records responded 200 in 40.5303 ms
+2026-12-12 22:41:27.225 +05:30 [INF] 1aa263beb462470783e6faac5b5794a3 HTTP GET /api/records responded 200 in 61.6164 ms
+2026-12-12 22:41:30.629 +05:30 [INF] 644385083bc042419b0902b4a4f57999 HTTP GET /api/records responded 200 in 30.4818 ms
+2026-12-12 22:43:58.450 +05:30 [INF] efa91c489f7b465aac8bbe3ab91d6d25 HTTP GET /api/records responded 200 in 46.4878 ms
+2026-12-12 22:44:16.426 +05:30 [INF] 9e5cb61c783549028bc15e43be17fcc6 HTTP GET /api/items responded 200 in 27.5652 ms
+2026-12-12 22:44:27.852 +05:30 [INF] 37f18e1dd844455cb50e03d3f0d8b1c3 User 2 updated item medical/m-self
+2026-12-12 22:44:27.852 +05:30 [INF] 37f18e1dd844455cb50e03d3f0d8b1c3 HTTP PUT /api/items/m-self responded 200 in 1434.9175 ms
+2026-12-12 22:44:36.916 +05:30 [INF] 105aa0629bdf4101b5da5fd86c3c6ba9 User 2 updated item medical/m-spouse
+2026-12-12 22:44:36.917 +05:30 [INF] 105aa0629bdf4101b5da5fd86c3c6ba9 HTTP PUT /api/items/m-spouse responded 200 in 63.2654 ms
+2026-12-12 22:44:43.860 +05:30 [INF] 0ac1e1e65fb548cc87852ef4148dc2df User 2 updated item medical/m-father
+2026-12-12 22:44:43.860 +05:30 [INF] 0ac1e1e65fb548cc87852ef4148dc2df HTTP PUT /api/items/m-father responded 200 in 102.6809 ms
+2026-12-12 22:45:05.567 +05:30 [INF] df5d98af1d484ccbadbe595468fa78d2 User 2 updated item medical/m-mother
+2026-12-12 22:45:05.567 +05:30 [INF] df5d98af1d484ccbadbe595468fa78d2 HTTP PUT /api/items/m-mother responded 200 in 135.4845 ms
+2026-12-12 22:45:17.169 +05:30 [INF] f63d483d0cec44708204f52ef50d5385 User 2 updated item medical/m-father
+2026-12-12 22:45:17.170 +05:30 [INF] f63d483d0cec44708204f52ef50d5385 HTTP PUT /api/items/m-father responded 200 in 236.5776 ms
+2026-12-12 22:45:24.439 +05:30 [INF] 16433aa47fa542bfa2f4d059e43b2ee0 User 2 updated item medical/m-child1
+2026-12-12 22:45:24.440 +05:30 [INF] 16433aa47fa542bfa2f4d059e43b2ee0 HTTP PUT /api/items/m-child1 responded 200 in 58.7777 ms
+2026-12-12 22:45:59.366 +05:30 [INF] ad997e6f1e744c3bb9b01243c39a51c2 User 2 updated item medical/m-child2
+2026-12-12 22:45:59.366 +05:30 [INF] ad997e6f1e744c3bb9b01243c39a51c2 HTTP PUT /api/items/m-child2 responded 200 in 70.8198 ms
+2026-12-12 22:46:04.446 +05:30 [INF] b5c9a8628c604513a3c31c3ad055ca82 HTTP GET /api/records responded 200 in 2.3395 ms
+2026-12-12 22:50:18.122 +05:30 [INF] aa57a7a2abf24c9aa1f8b81818609d39 HTTP GET /api/records responded 200 in 8.1699 ms
+2026-12-12 22:50:31.284 +05:30 [INF] b4beed04538c45678a8f455111312fdc HTTP GET /api/records responded 200 in 3.0913 ms
+2026-12-12 22:51:25.535 +05:30 [INF] 671c917188444293b9683d7377acd88b User 2 created record 10 in home:grocery
+2026-12-12 22:51:25.536 +05:30 [INF] 671c917188444293b9683d7377acd88b HTTP POST /api/records responded 201 in 192.8840 ms
+2026-12-12 22:52:05.364 +05:30 [INF] 9e4ecedfb73d47048b560b49ffe85b98 HTTP GET /api/items responded 200 in 2.9689 ms
+2026-12-12 22:52:08.767 +05:30 [INF] cf0d851053064645bc5588f6f46741d3 HTTP GET /api/records responded 200 in 3.0588 ms
+2026-12-12 22:52:12.749 +05:30 [INF] 01a199a981934b25b44a580a210a2a0a HTTP GET /api/records responded 200 in 2.0649 ms
+2026-12-12 22:52:20.523 +05:30 [INF] 86d14d9b1fe54cda9ff81475adf0eadc HTTP GET /api/items responded 200 in 2.7827 ms
+2026-12-12 22:52:23.106 +05:30 [INF] 6420182828a14515ad413c2ff297c89f HTTP GET /api/records responded 200 in 2.1726 ms
+2026-12-12 22:52:25.263 +05:30 [INF] efef9696ab0e4a98a9f86ad9239c7dcf HTTP GET /api/records responded 200 in 1.9763 ms
+2026-12-12 22:52:36.236 +05:30 [INF] 99f31c4a5671401681f2fc9f990224dd HTTP GET /api/records responded 200 in 2.3026 ms
+2026-12-12 22:52:41.942 +05:30 [INF] bfbcb48fc1dd45a18cbc4d88caaba41b HTTP GET /api/records responded 200 in 1.9561 ms
+2026-12-12 22:52:51.466 +05:30 [INF] eac618ce12d140b6a9a3413581218b9d HTTP GET /api/records responded 200 in 2.7066 ms
+2026-12-12 22:52:54.344 +05:30 [INF] ffe791846cbf470e8b3cc0a5e442524a HTTP GET /api/records responded 200 in 2.0418 ms
+2026-12-12 22:52:55.688 +05:30 [INF] e53bf205523441c88ea79032a98e46de HTTP GET /api/records responded 200 in 2.0955 ms
+2026-12-12 22:52:57.474 +05:30 [INF] 8c652e99322449c69a12866bd3813122 HTTP GET /api/records responded 200 in 2.0823 ms
+2026-12-12 22:52:59.781 +05:30 [INF] 89f5652789294ec9ba444d655bf55e3b HTTP GET /api/records responded 200 in 2.7697 ms
+2026-12-12 22:53:00.501 +05:30 [INF] 898827c31e654676800f3769177bccd5 HTTP GET /api/records responded 200 in 1.9969 ms
+2026-12-12 22:53:01.775 +05:30 [INF] f39473eeb17e4bde8646863efe030f80 HTTP GET /api/items responded 200 in 2.1861 ms
+2026-12-12 22:53:03.361 +05:30 [INF] 59f78c6f635040c182a24fca920f10d8 HTTP GET /api/items responded 200 in 2.1019 ms
+2026-12-12 22:53:08.785 +05:30 [INF] f623e8c0840240e1be31a2efb6a49c89 HTTP GET /api/records responded 200 in 2.0285 ms
+2026-12-12 22:59:36.480 +05:30 [INF] 57b0af7b1e834e03b328941985556119 HTTP GET /api/records responded 200 in 4.0408 ms
+2026-12-12 23:00:13.604 +05:30 [INF] 9f9cf526083f40b8b6448239d3898312 HTTP GET /api/records responded 200 in 2.1706 ms
+2026-12-12 23:00:15.268 +05:30 [INF] 9a88e69978dd4f08a5667c0705ece1f0 HTTP GET /api/records responded 200 in 3.9279 ms
+2026-12-12 23:00:16.188 +05:30 [INF] 1f33470583954d1a87354d629e6a5959 HTTP GET /api/records responded 200 in 2.2110 ms
+2026-12-12 23:00:19.175 +05:30 [INF] 3098b9e5c62b42708fbbf83a710584ea HTTP GET /api/records responded 200 in 6.0710 ms
+2026-12-12 23:00:26.805 +05:30 [INF] d538b71ebf3444a5955ed3ea38526f5f User 2 updated record 9
+2026-12-12 23:00:26.920 +05:30 [INF] d538b71ebf3444a5955ed3ea38526f5f HTTP PUT /api/records/9 responded 200 in 504.5428 ms
+2026-12-12 23:00:54.706 +05:30 [INF] a815bd4d638b44ddb4e06333c53fe942 HTTP GET /api/records responded 200 in 2.7611 ms
+2026-12-12 23:01:02.568 +05:30 [INF] 46a02a0e60044ff997e97499643d1c6c User 2 updated record 8
+2026-12-12 23:01:02.594 +05:30 [INF] 46a02a0e60044ff997e97499643d1c6c HTTP PUT /api/records/8 responded 200 in 252.9936 ms
+2026-12-12 23:01:16.712 +05:30 [INF] 412bff2b09b84d1b8cfa4469101345c0 User 2 updated record 8
+2026-12-12 23:01:16.714 +05:30 [INF] 412bff2b09b84d1b8cfa4469101345c0 HTTP PUT /api/records/8 responded 200 in 300.9770 ms
+2026-12-12 23:01:20.011 +05:30 [INF] 4b5edd428dbb4a9aaf1847791624dbff HTTP GET /api/records responded 200 in 30.2250 ms
+2026-12-12 23:01:20.813 +05:30 [INF] 41da1357f2834668848f05ac8ad88732 HTTP GET /api/records responded 200 in 3.1475 ms
+2026-12-12 23:01:41.591 +05:30 [INF] 77671b54a9ee40159b52d25cb9800e04 User 2 updated record 5
+2026-12-12 23:01:41.592 +05:30 [INF] 77671b54a9ee40159b52d25cb9800e04 HTTP PUT /api/records/5 responded 200 in 85.5418 ms
+2026-12-12 23:02:13.727 +05:30 [INF] cfa6f4a685cb450299e0ce914a0d3b58 HTTP GET /api/records responded 200 in 5.6597 ms
+2026-12-12 23:09:03.879 +05:30 [INF] 1bc1586eb93e4e4a9e1eb536f7cbbdd3 HTTP GET /api/records responded 200 in 4.6149 ms
+2026-12-12 23:11:04.568 +05:30 [INF] 4a645ab1c04443a7aea42f06721f2fb8 HTTP GET /api/records responded 200 in 2.9656 ms
+2026-12-12 23:15:14.609 +05:30 [INF] 9baf05674d8e460496b4d31985b46965 HTTP GET /api/records responded 200 in 4.3368 ms
+2026-12-12 23:16:08.634 +05:30 [INF] 5691c6511fba4cfc8028a7522e418bae User 2 updated record 5
+2026-12-12 23:16:08.637 +05:30 [INF] 5691c6511fba4cfc8028a7522e418bae HTTP PUT /api/records/5 responded 200 in 197.5565 ms
+2026-12-12 23:16:20.741 +05:30 [INF] 44beaa5092cb496fad7a74a0902e7620 HTTP GET /api/records responded 200 in 2.2775 ms
+2026-12-12 23:16:25.128 +05:30 [INF] 31967bcbc1f245158f810f57ccfbda26 HTTP GET /api/records responded 200 in 6.8671 ms
+2026-12-12 23:16:31.476 +05:30 [INF] 2f28196b78a04b8b9e409690c5b336ca HTTP GET /api/records responded 200 in 19.7731 ms
+2026-12-12 23:17:21.822 +05:30 [INF] fc1ef0cff0054a71a66f0ceb8b69afda HTTP GET /api/records responded 200 in 4.7863 ms
+2026-12-12 23:17:25.035 +05:30 [INF] 98826810380f46f5adcdf070ebf1a446 HTTP GET /api/records responded 200 in 1.9717 ms
+2026-12-12 23:17:28.608 +05:30 [INF] 528dac489bc34acf8a05a3a5e46ece69 HTTP GET /api/records responded 200 in 2.4561 ms
+2026-12-12 23:17:31.828 +05:30 [INF] 280dc0927d584877a563c1598b9b725d HTTP GET /api/records responded 200 in 47.8695 ms
+2026-12-12 23:17:33.156 +05:30 [INF] 4181ab501cb84889956516076ceb024e HTTP GET /api/items responded 200 in 2.1944 ms
+2026-12-12 23:17:40.190 +05:30 [INF] ad70ed97a865446f955bebe1378d9bb7 HTTP GET /api/records responded 200 in 4.5593 ms

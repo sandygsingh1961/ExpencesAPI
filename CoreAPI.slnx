@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CoreAPI.Api/CoreAPI.Api.csproj" />
+    <Project Path="src/CoreAPI.Application/CoreAPI.Application.csproj" />
+    <Project Path="src/CoreAPI.Domain/CoreAPI.Domain.csproj" />
+    <Project Path="src/CoreAPI.Infrastructure/CoreAPI.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CoreAPI.Tests/CoreAPI.Tests.csproj" />
+  </Folder>
+</Solution>

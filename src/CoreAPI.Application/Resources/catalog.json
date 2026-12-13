@@ -1,0 +1,4752 @@
+{
+ "menus": [
+  {
+   "id": "home",
+   "name": "Home",
+   "icon": "🏠",
+   "perItem": false
+  },
+  {
+   "id": "travel",
+   "name": "Travel",
+   "icon": "✈️",
+   "perItem": false
+  },
+  {
+   "id": "village",
+   "name": "Village",
+   "icon": "🌾",
+   "perItem": false
+  },
+  {
+   "id": "maintenance",
+   "name": "Maintenance",
+   "icon": "🛠️",
+   "perItem": true
+  },
+  {
+   "id": "medical",
+   "name": "Medical",
+   "icon": "🏥",
+   "perItem": true
+  },
+  {
+   "id": "insurance",
+   "name": "Insurance",
+   "icon": "🛡️",
+   "perItem": true
+  },
+  {
+   "id": "education",
+   "name": "Education",
+   "icon": "🎓",
+   "perItem": true
+  },
+  {
+   "id": "vehicle",
+   "name": "Vehicle",
+   "icon": "🚗",
+   "perItem": true
+  }
+ ],
+ "forms": [
+  {
+   "menu": "home",
+   "section": "vegetable",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "fruit",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "rice",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "dal",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "aata",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "milk",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "oil",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "grocery",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "electric",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Electricity Board",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Consumer No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "units",
+     "label": "Units Consumed",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "gas",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Gas Agency",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Consumer No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "water",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Water Board",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Connection No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "internet",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Provider",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Customer ID",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "plan",
+     "label": "Plan",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "mobile",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Operator / Provider",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Mobile / Customer No",
+     "type": "tel",
+     "required": true
+    },
+    {
+     "key": "plan",
+     "label": "Plan / Pack",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "rechargeDate",
+     "label": "Recharge Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "dth",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Operator / Provider",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Mobile / Customer No",
+     "type": "tel",
+     "required": true
+    },
+    {
+     "key": "plan",
+     "label": "Plan / Pack",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "rechargeDate",
+     "label": "Recharge Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "rent",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Landlord",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Property / Flat",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "utensils",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Brand",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Warranty Till",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "appliances",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Brand",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Warranty Till",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "furniture",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Brand",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Warranty Till",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "cleaning",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "maid",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Contact No",
+     "type": "tel",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "days",
+     "label": "Days / Visits",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Salary / Charges (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "cook",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Contact No",
+     "type": "tel",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "days",
+     "label": "Days / Visits",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Salary / Charges (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "laundry",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Contact No",
+     "type": "tel",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "days",
+     "label": "Days / Visits",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Salary / Charges (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "newspaper",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Contact No",
+     "type": "tel",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "days",
+     "label": "Days / Visits",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Salary / Charges (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "ola",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Pickup Location",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Drop Location",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "tripDate",
+     "label": "Trip Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "rideType",
+     "label": "Ride Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Bike",
+      "Auto",
+      "Mini",
+      "Prime Sedan",
+      "SUV"
+     ]
+    },
+    {
+     "key": "distance",
+     "label": "Distance (km)",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Fare (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    },
+    {
+     "key": "bookingId",
+     "label": "Booking ID",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "uber",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Pickup Location",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Drop Location",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "tripDate",
+     "label": "Trip Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "rideType",
+     "label": "Ride Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Moto",
+      "Auto",
+      "UberGo",
+      "Premier",
+      "XL"
+     ]
+    },
+    {
+     "key": "distance",
+     "label": "Distance (km)",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Fare (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    },
+    {
+     "key": "bookingId",
+     "label": "Booking ID",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "rapido",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Pickup Location",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Drop Location",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "tripDate",
+     "label": "Trip Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "rideType",
+     "label": "Ride Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Bike",
+      "Auto",
+      "Cab"
+     ]
+    },
+    {
+     "key": "distance",
+     "label": "Distance (km)",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Fare (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    },
+    {
+     "key": "bookingId",
+     "label": "Booking ID",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "train",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "From Station",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "To Station",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "trainName",
+     "label": "Train Name / No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "pnr",
+     "label": "PNR No",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "journeyDate",
+     "label": "Journey Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "travelClass",
+     "label": "Class",
+     "type": "select",
+     "required": true,
+     "options": [
+      "SL",
+      "3A",
+      "2A",
+      "1A",
+      "CC",
+      "2S"
+     ]
+    },
+    {
+     "key": "passengers",
+     "label": "Passengers",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Ticket Fare (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "ticketStatus",
+     "label": "Ticket Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Confirmed",
+      "RAC",
+      "Waiting",
+      "Cancelled"
+     ]
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "bus",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "From",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "To",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "operator",
+     "label": "Bus Operator",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "journeyDate",
+     "label": "Journey Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "seatType",
+     "label": "Seat Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "AC Sleeper",
+      "Non-AC Sleeper",
+      "AC Seater",
+      "Non-AC Seater"
+     ]
+    },
+    {
+     "key": "passengers",
+     "label": "Passengers",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Ticket Fare (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "ticketNo",
+     "label": "Ticket No",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "tourist",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Pickup Location",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Destination",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "agency",
+     "label": "Agency / Driver",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "contact",
+     "label": "Driver Contact",
+     "type": "tel",
+     "required": false
+    },
+    {
+     "key": "startDate",
+     "label": "Start Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "endDate",
+     "label": "End Date",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "carType",
+     "label": "Car Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Hatchback",
+      "Sedan",
+      "SUV",
+      "Tempo Traveller"
+     ]
+    },
+    {
+     "key": "distance",
+     "label": "Total Distance (km)",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Total Cost (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "flight",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "From (Airport)",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "To (Airport)",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "airline",
+     "label": "Airline",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "flightNo",
+     "label": "Flight No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "pnr",
+     "label": "PNR No",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "travelDate",
+     "label": "Travel Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "travelClass",
+     "label": "Class",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Economy",
+      "Premium Economy",
+      "Business"
+     ]
+    },
+    {
+     "key": "passengers",
+     "label": "Passengers",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Ticket Fare (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "hotel",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Hotel Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "City",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "checkIn",
+     "label": "Check-in",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "checkOut",
+     "label": "Check-out",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "rooms",
+     "label": "Rooms",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Total Bill (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    },
+    {
+     "key": "bookingId",
+     "label": "Booking ID",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "travel",
+   "section": "metro",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "From",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "To",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "tripDate",
+     "label": "Trip Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "transport",
+     "label": "Transport",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Metro",
+      "Local Train",
+      "City Bus",
+      "Auto"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Fare (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending",
+      "Refunded"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "Cash",
+      "Credit Card",
+      "Wallet",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "trip",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "From (City)",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "To (Village)",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "tripDate",
+     "label": "Travel Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "returnDate",
+     "label": "Return Date",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "transport",
+     "label": "Travelled By",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Bus",
+      "Train",
+      "Own Car",
+      "Bike",
+      "Taxi / Cab",
+      "Plane"
+     ]
+    },
+    {
+     "key": "passengers",
+     "label": "Passengers",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Travel Cost (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "money",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Sent To",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Purpose",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "sendDate",
+     "label": "Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount Sent (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    },
+    {
+     "key": "refNo",
+     "label": "Reference / UTR No",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "farming",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Work / Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Field / Plot",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "workDate",
+     "label": "Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "category",
+     "label": "Expense Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Seeds",
+      "Fertilizer",
+      "Pesticide",
+      "Labour",
+      "Tractor / Equipment",
+      "Irrigation / Water",
+      "Pump Electricity",
+      "Other"
+     ]
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "crops",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Crop",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Buyer / Mandi",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "saleDate",
+     "label": "Sale Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity (quintal)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "rate",
+     "label": "Rate per Quintal (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount Received (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "cattle",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Animal / Herd",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Vendor / Vet",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "workDate",
+     "label": "Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "category",
+     "label": "Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Fodder",
+      "Medicine",
+      "Vet Visit",
+      "Purchase",
+      "Sale",
+      "Other"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "labour",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Worker Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Contact No",
+     "type": "tel",
+     "required": false
+    },
+    {
+     "key": "work",
+     "label": "Work Done",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "days",
+     "label": "Days",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "wage",
+     "label": "Wage per Day (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Total Paid (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "land",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Description",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Khata / Survey / Consumer No",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "category",
+     "label": "Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "House Repair",
+      "Construction",
+      "Property Tax",
+      "Land Revenue",
+      "Electricity Bill",
+      "Water / Borewell",
+      "Other"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "docs",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Document / Dues",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Reference No",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "category",
+     "label": "Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Ration Card",
+      "Aadhaar / Voter ID",
+      "Caste / Income Certificate",
+      "Panchayat Tax",
+      "Land Record (7/12)",
+      "Other"
+     ]
+    },
+    {
+     "key": "issueDate",
+     "label": "Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Fee Paid (₹)",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "medical",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Doctor / Clinic",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Patient",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "visitDate",
+     "label": "Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "reason",
+     "label": "Reason / Diagnosis",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "events",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Event",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Family / Host",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "category",
+     "label": "Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Marriage",
+      "Festival",
+      "Puja / Havan",
+      "Birthday / Naming",
+      "Funeral / Terahvi",
+      "Other"
+     ]
+    },
+    {
+     "key": "eventDate",
+     "label": "Event Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount Spent (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "gifts",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Given To",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Occasion",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "giftDate",
+     "label": "Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "giftType",
+     "label": "Gift Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Cash",
+      "Gift / Clothes",
+      "Sweets",
+      "Other"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "maintenance",
+   "section": "electric",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Electricity Board",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Consumer No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "units",
+     "label": "Units Consumed",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "maintenance",
+   "section": "gas",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Gas Agency",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Consumer / Booking No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "booked",
+     "label": "Refill Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "maintenance",
+   "section": "water",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Water Board",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Connection No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "maintenance",
+   "section": "society",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Society / Association",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Receipt No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "maintenance",
+   "section": "paint",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Painter / Contractor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Contact No",
+     "type": "tel",
+     "required": true
+    },
+    {
+     "key": "area",
+     "label": "Area / Rooms Painted",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "workDate",
+     "label": "Work Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Cost (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "maintenance",
+   "section": "repairs",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Technician / Vendor",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Contact No",
+     "type": "tel",
+     "required": true
+    },
+    {
+     "key": "work",
+     "label": "Work Done",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "workDate",
+     "label": "Work Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Cost (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "medical",
+   "section": "visits",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Doctor Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Clinic / Hospital",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "visitDate",
+     "label": "Visit Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "diagnosis",
+     "label": "Reason / Diagnosis",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Fee Paid (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "nextVisit",
+     "label": "Next Visit",
+     "type": "date",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "medical",
+   "section": "medicines",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Medicine Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Dosage / Frequency",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "doctor",
+     "label": "Prescribed By",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "start",
+     "label": "Start Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "end",
+     "label": "End Date",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Cost (₹)",
+     "type": "number",
+     "required": true
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "medical",
+   "section": "labs",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Test Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Lab Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "testDate",
+     "label": "Test Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "result",
+     "label": "Result / Remark",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Cost (₹)",
+     "type": "number",
+     "required": true
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "medical",
+   "section": "vaccines",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Vaccine",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Dose",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "given",
+     "label": "Date Given",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "nextDue",
+     "label": "Next Due",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "clinic",
+     "label": "Clinic / Hospital",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Cost (₹)",
+     "type": "number",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "medical",
+   "section": "hospital",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Hospital",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Bill No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "admitted",
+     "label": "Admission Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "discharged",
+     "label": "Discharge Date",
+     "type": "date",
+     "required": false
+    },
+    {
+     "key": "reason",
+     "label": "Reason",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Total Bill (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "claimed",
+     "label": "Insurance Claimed (₹)",
+     "type": "number",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "insurance",
+   "section": "health",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Insurance Company",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Policy No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "sumInsured",
+     "label": "Sum Insured (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Premium Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "start",
+     "label": "Start Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "nominee",
+     "label": "Nominee",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "insurance",
+   "section": "life",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Insurance Company",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Policy No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "sumInsured",
+     "label": "Sum Assured (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Premium Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "start",
+     "label": "Start Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Maturity Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "nominee",
+     "label": "Nominee",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "insurance",
+   "section": "critical",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Insurance Company",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Policy No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "sumInsured",
+     "label": "Sum Insured (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Premium Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "start",
+     "label": "Start Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "nominee",
+     "label": "Nominee",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "insurance",
+   "section": "accident",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Insurance Company",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Policy No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "sumInsured",
+     "label": "Cover Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Premium Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": true
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "insurance",
+   "section": "card",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Insurer / TPA",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Card No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "policyNo",
+     "label": "Policy No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "helpline",
+     "label": "Cashless Helpline",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "hospital",
+     "label": "Preferred Network Hospital",
+     "type": "text",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "insurance",
+   "section": "claims",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Insurance Company",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Claim No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "hospital",
+     "label": "Hospital",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "claimDate",
+     "label": "Claim Date",
+     "type": "date",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Claimed Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "approved",
+     "label": "Approved Amount (₹)",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Submitted",
+      "In Review",
+      "Approved",
+      "Settled",
+      "Rejected"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "education",
+   "section": "fees",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "title",
+     "label": "Fee Type",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Fees Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "receipt",
+     "label": "Receipt No",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "paidOn",
+     "label": "Paid On",
+     "type": "date",
+     "required": true
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "education",
+   "section": "picnic",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "title",
+     "label": "Picnic Place",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Picnic Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "picnicDate",
+     "label": "Picnic Date",
+     "type": "date",
+     "required": true
+    }
+   ],
+   "uploads": [],
+   "rules": []
+  },
+  {
+   "menu": "education",
+   "section": "stationery",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "title",
+     "label": "Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "purchased",
+     "label": "Purchase Date",
+     "type": "date",
+     "required": true
+    }
+   ],
+   "uploads": [],
+   "rules": []
+  },
+  {
+   "menu": "education",
+   "section": "project",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "title",
+     "label": "Project Name",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "subject",
+     "label": "Subject",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Project Cost (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "due",
+     "label": "Submission Date",
+     "type": "date",
+     "required": true
+    }
+   ],
+   "uploads": [],
+   "rules": []
+  },
+  {
+   "menu": "education",
+   "section": "function",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "title",
+     "label": "Event / Item",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "role",
+     "label": "Role / Costume",
+     "type": "text",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "eventDate",
+     "label": "Event Date",
+     "type": "date",
+     "required": true
+    }
+   ],
+   "uploads": [],
+   "rules": []
+  },
+  {
+   "menu": "vehicle",
+   "section": "petrol",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "km",
+     "label": "Current Kilometers",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Petrol Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "liters",
+     "label": "Petrol Liters (L)",
+     "type": "number",
+     "required": true
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "vehicle",
+   "section": "maintenance",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "amount",
+     "label": "Maintenance Expenses (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "remark",
+     "label": "Remark",
+     "type": "text",
+     "required": false,
+     "maxLength": 120
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    },
+    {
+     "key": "damagePhotos",
+     "multiple": true
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "vehicle",
+   "section": "damage",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "amount",
+     "label": "Damage Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "claim",
+     "label": "Insurance Claim Amount (₹)",
+     "type": "number",
+     "required": false
+    }
+   ],
+   "uploads": [
+    {
+     "key": "images",
+     "multiple": true
+    }
+   ],
+   "rules": [
+    {
+     "field": "claim",
+     "notAbove": "amount",
+     "message": "Insurance claim cannot be more than the damage amount"
+    }
+   ]
+  },
+  {
+   "menu": "vehicle",
+   "section": "insurance",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Insurance Company",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "number",
+     "label": "Policy No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Premium Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": true
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "vehicle",
+   "section": "puc",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "number",
+     "label": "Certificate No",
+     "type": "text",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "PUC Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Valid Till",
+     "type": "date",
+     "required": true
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  }
+ ],
+ "custom": {
+  "menu": "custom",
+  "section": "note",
+  "perItem": false,
+  "fields": [
+   {
+    "key": "text",
+    "label": "Item",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "amount",
+    "label": "Amount (₹)",
+    "type": "number",
+    "required": true
+   }
+  ],
+  "uploads": [],
+  "rules": []
+ },
+ "defaultItems": [
+  {
+   "menu": "maintenance",
+   "slug": "f-1",
+   "name": "Flat 101",
+   "icon": "🏢",
+   "details": {
+    "relation": "Block A",
+    "owner": "Mr. Sharma",
+    "floor": "1st",
+    "area": "850"
+   }
+  },
+  {
+   "menu": "maintenance",
+   "slug": "f-2",
+   "name": "Flat 102",
+   "icon": "🏢",
+   "details": {
+    "relation": "Block A",
+    "owner": "Mrs. Verma",
+    "floor": "1st",
+    "area": "850"
+   }
+  },
+  {
+   "menu": "maintenance",
+   "slug": "f-3",
+   "name": "Flat 201",
+   "icon": "🏢",
+   "details": {
+    "relation": "Block A",
+    "owner": "Mr. Khan",
+    "floor": "2nd",
+    "area": "950"
+   }
+  },
+  {
+   "menu": "maintenance",
+   "slug": "f-4",
+   "name": "Flat 202",
+   "icon": "🏢",
+   "details": {
+    "relation": "Block A",
+    "owner": "Mr. Patil",
+    "floor": "2nd",
+    "area": "950"
+   }
+  },
+  {
+   "menu": "maintenance",
+   "slug": "f-5",
+   "name": "Flat 301",
+   "icon": "🏢",
+   "details": {
+    "relation": "Block A",
+    "owner": "Ms. Iyer",
+    "floor": "3rd",
+    "area": "1100"
+   }
+  },
+  {
+   "menu": "medical",
+   "slug": "m-self",
+   "name": "Self",
+   "icon": "🧑",
+   "details": {
+    "relation": "Self",
+    "age": "38",
+    "blood": "B+"
+   }
+  },
+  {
+   "menu": "medical",
+   "slug": "m-spouse",
+   "name": "Spouse",
+   "icon": "👩",
+   "details": {
+    "relation": "Spouse",
+    "age": "35",
+    "blood": "O+"
+   }
+  },
+  {
+   "menu": "medical",
+   "slug": "m-father",
+   "name": "Father",
+   "icon": "👨",
+   "details": {
+    "relation": "Father",
+    "age": "66",
+    "blood": "A+"
+   }
+  },
+  {
+   "menu": "medical",
+   "slug": "m-mother",
+   "name": "Mother",
+   "icon": "👵",
+   "details": {
+    "relation": "Mother",
+    "age": "62",
+    "blood": "B+"
+   }
+  },
+  {
+   "menu": "medical",
+   "slug": "m-child1",
+   "name": "Aarav",
+   "icon": "👦",
+   "details": {
+    "relation": "Child 1",
+    "age": "10",
+    "blood": "B+"
+   }
+  },
+  {
+   "menu": "medical",
+   "slug": "m-child2",
+   "name": "Diya",
+   "icon": "👧",
+   "details": {
+    "relation": "Child 2",
+    "age": "8",
+    "blood": "O+"
+   }
+  },
+  {
+   "menu": "insurance",
+   "slug": "m-self",
+   "name": "Self",
+   "icon": "🧑",
+   "details": {
+    "relation": "Self",
+    "age": "38",
+    "blood": "B+"
+   }
+  },
+  {
+   "menu": "insurance",
+   "slug": "m-spouse",
+   "name": "Spouse",
+   "icon": "👩",
+   "details": {
+    "relation": "Spouse",
+    "age": "35",
+    "blood": "O+"
+   }
+  },
+  {
+   "menu": "insurance",
+   "slug": "m-father",
+   "name": "Father",
+   "icon": "👨",
+   "details": {
+    "relation": "Father",
+    "age": "66",
+    "blood": "A+"
+   }
+  },
+  {
+   "menu": "insurance",
+   "slug": "m-mother",
+   "name": "Mother",
+   "icon": "👵",
+   "details": {
+    "relation": "Mother",
+    "age": "62",
+    "blood": "B+"
+   }
+  },
+  {
+   "menu": "insurance",
+   "slug": "m-child1",
+   "name": "Aarav",
+   "icon": "👦",
+   "details": {
+    "relation": "Child 1",
+    "age": "10",
+    "blood": "B+"
+   }
+  },
+  {
+   "menu": "insurance",
+   "slug": "m-child2",
+   "name": "Diya",
+   "icon": "👧",
+   "details": {
+    "relation": "Child 2",
+    "age": "8",
+    "blood": "O+"
+   }
+  },
+  {
+   "menu": "education",
+   "slug": "child-1",
+   "name": "Aarav",
+   "icon": "👦",
+   "details": {
+    "grade": "Class 5",
+    "school": "St. Mary High School",
+    "roll": "17"
+   }
+  },
+  {
+   "menu": "education",
+   "slug": "child-2",
+   "name": "Diya",
+   "icon": "👧",
+   "details": {
+    "grade": "Class 3",
+    "school": "St. Mary High School",
+    "roll": "9"
+   }
+  },
+  {
+   "menu": "vehicle",
+   "slug": "two-wheeler",
+   "name": "2 Wheeler",
+   "icon": "🏍️",
+   "details": {
+    "registration": "MH12AB1234",
+    "chassis": "ME4JC123456789012",
+    "engine": "JC12E1234567"
+   }
+  },
+  {
+   "menu": "vehicle",
+   "slug": "four-wheeler",
+   "name": "4 Wheeler",
+   "icon": "🚗",
+   "details": {
+    "registration": "MH12CD5678",
+    "chassis": "MA3EWB1S100123456",
+    "engine": "K12MN1234567"
+   }
+  }
+ ]
+}

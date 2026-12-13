@@ -1,0 +1,6 @@
+2026-12-13 15:22:29.742 +05:30 [INF] 40496ce391e149f4a02d2e8929a522c9 HTTP GET /api/records responded 401 in 2081.7719 ms
+2026-12-13 16:54:24.127 +05:30 [INF]  Removed 2 old OTP codes
+2026-12-13 17:54:20.845 +05:30 [INF]  Removed 2 old OTP codes
+2026-12-13 20:36:24.753 +05:30 [INF]  Application is shutting down...
+2026-12-13 20:36:32.653 +05:30 [DBG]  Hosting stopping
+2026-12-13 20:38:21.960 +05:30 [DBG]  Hosting stopped
