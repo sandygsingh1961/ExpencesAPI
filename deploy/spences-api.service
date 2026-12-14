@@ -7,6 +7,7 @@ Wants=network-online.target
 User=spences
 WorkingDirectory=/opt/spences/current
 ExecStart=/opt/spences/current/CoreAPI.Api
+EnvironmentFile=/etc/spences/base.env
 EnvironmentFile=/etc/spences/api.env
 Restart=always
 RestartSec=5

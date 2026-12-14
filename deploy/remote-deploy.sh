@@ -1,10 +1,9 @@
 #!/usr/bin/env bash
-# Runs ON the instance (as root, through SSM). Usage: remote-deploy.sh <sha> <extracted-dir> <region> <ssm-param-path>
+# Runs ON the instance as root (sudo). Usage: remote-deploy.sh <sha> <extracted-dir>
 set -euo pipefail
-SHA=$1; SRC=$2; REGION=$3; PARAM_PATH=$4
+SHA=$1; SRC=$2
 APP=/opt/spences; DATA=/var/lib/spences; REL=$APP/releases/$SHA; PORT=5100
 
-command -v jq >/dev/null || { dnf install -y jq 2>/dev/null || yum install -y jq 2>/dev/null || apt-get install -y jq; }
 id spences &>/dev/null || useradd --system --home-dir "$APP" --shell /usr/sbin/nologin spences
 mkdir -p "$APP/releases" "$DATA/Data" "$DATA/logs" /etc/spences
 chown -R spences:spences "$DATA"
@@ -16,17 +15,15 @@ rm -rf "$REL/Data" "$REL/logs"
 ln -s "$DATA/Data" "$REL/Data"; ln -s "$DATA/logs" "$REL/logs"
 chmod +x "$REL/CoreAPI.Api"
 
-# Settings: fixed values here, secrets (Jwt__Key, Smtp__Password, S3__BucketName ...) from SSM Parameter Store.
-# A parameter named /spences/prod/Jwt__Key becomes the environment variable Jwt__Key.
-{
-  echo "ASPNETCORE_ENVIRONMENT=Production"
-  echo "ASPNETCORE_URLS=http://0.0.0.0:$PORT"
-  echo "DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1"
-  echo "ForwardedHeaders__TrustAll=true"
-  aws ssm get-parameters-by-path --region "$REGION" --path "$PARAM_PATH" --recursive --with-decryption --output json \
-    | jq -r '.Parameters[] | "\(.Name | split("/") | last)=\(.Value | @json)"'
-} > /etc/spences/api.env.new
-chmod 600 /etc/spences/api.env.new; mv /etc/spences/api.env.new /etc/spences/api.env
+# Fixed settings, rewritten on every deployment. Secrets stay in /etc/spences/api.env, which you create once by hand (see deploy/README.md).
+cat > /etc/spences/base.env <<ENV
+ASPNETCORE_ENVIRONMENT=Production
+ASPNETCORE_URLS=http://0.0.0.0:$PORT
+DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
+ForwardedHeaders__TrustAll=true
+ENV
+[ -f /etc/spences/api.env ] || { echo "Missing /etc/spences/api.env (needs at least Jwt__Key). See deploy/README.md." >&2; exit 1; }
+chmod 600 /etc/spences/api.env /etc/spences/base.env
 
 install -m 644 "$SRC/deploy/spences-api.service" /etc/systemd/system/spences-api.service
 systemctl daemon-reload; systemctl enable spences-api >/dev/null

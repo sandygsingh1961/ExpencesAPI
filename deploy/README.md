@@ -1,46 +1,51 @@
-# Deploying to a private-subnet Linux instance
+# Deploying to a private-subnet Linux instance (no S3 release bucket)
 
-Push to `main` -> GitHub Actions builds, tests, publishes (self-contained Linux) -> uploads the archive to S3 ->
-**SSM Run Command** tells the instance to download it, switch the `current` symlink, restart the service and check `/health`.
-If the health check fails the instance returns to the previous release and the job fails.
-No SSH, no inbound ports, no bastion: GitHub never connects to the instance.
+Push to `main` -> GitHub Actions builds, tests, publishes (self-contained Linux) -> copies the archive **straight to the instance**
+with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never needs network access to the subnet) ->
+`remote-deploy.sh` switches the `current` symlink, restarts `spences-api` and checks `/health`; a failed check rolls back.
 
-## One-time AWS setup
+## Details you must provide
 
-1. **Instance** (Amazon Linux 2023 / Ubuntu, SSM Agent installed) in a private subnet, tagged `Role=spences-api`.
-   Network: a NAT gateway, **or** VPC endpoints `ssm`, `ssmmessages`, `ec2messages` + an S3 gateway endpoint
-   (SSM parameters need the `ssm` endpoint too).
-2. **Instance role** = `AmazonSSMManagedInstanceCore` plus:
-   - `s3:GetObject` on `arn:aws:s3:::<DEPLOY_BUCKET>/releases/*`
-   - `ssm:GetParametersByPath` on `arn:aws:ssm:<region>:<account>:parameter/spences/prod*` and `kms:Decrypt` on the key of SecureString parameters
-   - the S3 image permissions the app needs: `s3:PutObject/GetObject/DeleteObject` on `arn:aws:s3:::<IMAGE_BUCKET>/uploads/*`
-3. **Deploy bucket**: a private S3 bucket (block public access) for release archives; add a lifecycle rule to expire `releases/` after 30 days.
-4. **App settings** in Parameter Store under `/spences/prod/` (SecureString for secrets). The last path segment is the variable name:
-   `Jwt__Key` (32+ chars), `Smtp__Host`, `Smtp__From`, `Smtp__Username`, `Smtp__Password`, `S3__BucketName`, `S3__Region`,
-   `AllowedHosts` (your real host names, e.g. `api.example.com;*.elb.amazonaws.com`; the default list only allows localhost).
-5. **GitHub OIDC role** (IAM > Identity providers > `token.actions.githubusercontent.com`, audience `sts.amazonaws.com`).
-   Trust policy condition: `"token.actions.githubusercontent.com:sub": "repo:<owner>/<repo>:environment:production"`.
-   Permissions: `s3:PutObject` on `<DEPLOY_BUCKET>/releases/*`; `ssm:SendCommand` on the `AWS-RunShellScript` document and on instances
-   (condition `ssm:resourceTag/Role = spences-api`); `ssm:ListCommandInvocations`, `ssm:GetCommandInvocation`, `ssm:ListCommands`.
-6. **GitHub** > Settings > Environments > `production` (add required reviewers if you want approvals), then repository/environment **variables**:
+| Where | Name | Value |
+|---|---|---|
+| GitHub variable | `AWS_DEPLOY_ROLE_ARN` | IAM role GitHub assumes (OIDC) |
+| GitHub variable | `AWS_REGION` | e.g. `ap-south-1` |
+| GitHub variable | `INSTANCE_ID` | `i-0123456789abcdef0` |
+| GitHub variable | `SSH_USER` | `ec2-user` (Amazon Linux) / `ubuntu` |
+| GitHub **secret** | `SSH_PRIVATE_KEY` | private half of a deploy key (whole file, including BEGIN/END lines) |
+| GitHub variable (optional) | `RUNTIME` | `linux-arm64` for Graviton; default `linux-x64` |
 
-   | Variable | Example |
-   |---|---|
-   | `AWS_DEPLOY_ROLE_ARN` | `arn:aws:iam::123456789012:role/github-spences-deploy` |
-   | `AWS_REGION` | `ap-south-1` |
-   | `DEPLOY_BUCKET` | `spences-deploy-artifacts` |
-   | `INSTANCE_TAG_VALUE` | `spences-api` |
-   | `PARAM_PATH` | `/spences/prod` |
-   | `RUNTIME` (optional) | `linux-arm64` for Graviton, default `linux-x64` |
+## One-time setup
 
-## What runs where
+1. **Deploy key**: `ssh-keygen -t ed25519 -f deploy_key -N ""`. Put `deploy_key` in the `SSH_PRIVATE_KEY` secret and append `deploy_key.pub`
+   to `~/.ssh/authorized_keys` of `SSH_USER` on the instance (use Session Manager to get a shell). The user needs passwordless `sudo` (default on both distros).
+2. **Instance**: SSM Agent running (preinstalled on Amazon Linux / Ubuntu AMIs), `sshd` running (it can listen on the private IP only; no inbound security group rule is needed),
+   instance role `AmazonSSMManagedInstanceCore`. Private subnet reaches SSM through a NAT gateway, or VPC endpoints `ssm`, `ssmmessages`, `ec2messages`.
+3. **GitHub OIDC role** (IAM > Identity providers > `token.actions.githubusercontent.com`, audience `sts.amazonaws.com`).
+   Trust condition: `"token.actions.githubusercontent.com:sub": "repo:<owner>/<repo>:environment:production"`.
+   Permissions: `ssm:StartSession` on `arn:aws:ec2:<region>:<account>:instance/<INSTANCE_ID>` and on
+   `arn:aws:ssm:*:*:document/AWS-StartSSHSession`; `ssm:TerminateSession` and `ssm:ResumeSession` on `arn:aws:ssm:*:*:session/${aws:userid}-*`.
+4. **Secrets file on the instance**, created once (never in GitHub):
+   ```bash
+   sudo mkdir -p /etc/spences && sudo tee /etc/spences/api.env >/dev/null <<'ENV'
+   Jwt__Key=<32+ random characters>
+   AllowedHosts=api.example.com
+   Smtp__Host=smtp.gmail.com
+   Smtp__From=you@gmail.com
+   Smtp__Username=you@gmail.com
+   Smtp__Password=<app password>
+   S3__BucketName=<image bucket>
+   S3__Region=ap-south-1
+   ENV
+   sudo chmod 600 /etc/spences/api.env
+   ```
+   `AllowedHosts` must list your real host names (the default only allows localhost). Image uploads still use S3: give the **instance role**
+   `s3:PutObject/GetObject/DeleteObject` on `arn:aws:s3:::<image-bucket>/uploads/*`.
+5. **GitHub** > Settings > Environments > `production` (optionally required reviewers), and add the variables/secret above.
 
-- App listens on `http://0.0.0.0:5100`. Put an ALB (or NGINX) in front; target group health check `GET /health` on port 5100,
-  success codes `200-399` (the app answers plain-HTTP requests with a redirect unless `X-Forwarded-Proto: https` is present).
-  Instance security group: allow 5100 **only** from the ALB's security group.
-- `ForwardedHeaders__TrustAll=true` is set on the instance so the ALB's `X-Forwarded-*` headers are trusted. Keep the security group rule above.
-- SQLite (`Data/app.db`) and logs live in `/var/lib/spences` and survive deployments. SQLite means **one instance only**;
-  for more, move to a shared database first. With one instance a deploy has a few seconds of downtime during restart.
-- Releases: `/opt/spences/releases/<sha>` (5 kept), `current` symlink, service `spences-api`.
-  Logs: `journalctl -u spences-api` (via Session Manager) or `/var/lib/spences/logs`.
-- Manual rollback: re-run the workflow on an older commit, or `ln -sfn /opt/spences/releases/<old> /opt/spences/current && systemctl restart spences-api`.
+## Notes
+
+- App listens on `http://0.0.0.0:5100`. Put an ALB in front with health check `GET /health`, success codes `200-399`; allow port 5100 only from the ALB's security group.
+- SQLite (`Data/app.db`) and logs live in `/var/lib/spences` and survive deployments. SQLite means **one instance**; a deploy has a few seconds of downtime.
+- Releases: `/opt/spences/releases/<sha>` (5 kept), `current` symlink. Logs: `journalctl -u spences-api`.
+- Manual rollback: `sudo ln -sfn /opt/spences/releases/<old> /opt/spences/current && sudo systemctl restart spences-api`.
