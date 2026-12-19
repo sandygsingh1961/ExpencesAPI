@@ -11,6 +11,36 @@ namespace CoreAPI.Infrastructure.Persistence.Migrations
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
+            // The target database may already hold an older, empty copy of these tables that EF knows nothing about.
+            // Drop them so the tables below can be created, but only when every one of them is empty; otherwise stop
+            // and leave the data alone. On a fresh database none of the tables exist and this does nothing.
+            migrationBuilder.Sql(@"
+DECLARE @rows int = 0, @n sysname, @c int, @sql nvarchar(max);
+DECLARE t CURSOR LOCAL FAST_FORWARD FOR
+    SELECT n FROM (VALUES (N'Uploads'),(N'RecordFiles'),(N'Records'),(N'Items'),(N'Menus'),(N'OtpCodes'),(N'Users')) v(n);
+OPEN t; FETCH NEXT FROM t INTO @n;
+WHILE @@FETCH_STATUS = 0
+BEGIN
+    IF OBJECT_ID(N'dbo.' + QUOTENAME(@n), N'U') IS NOT NULL
+    BEGIN
+        SET @sql = N'SELECT @c = COUNT(*) FROM dbo.' + QUOTENAME(@n);
+        EXEC sp_executesql @sql, N'@c int OUTPUT', @c = @c OUTPUT;
+        SET @rows = @rows + @c;
+    END
+    FETCH NEXT FROM t INTO @n;
+END
+CLOSE t; DEALLOCATE t;
+IF @rows > 0
+    THROW 50000, N'Existing tables in this database contain data, so they were not dropped. Migrate or remove them manually.', 1;
+DROP TABLE IF EXISTS dbo.Uploads;
+DROP TABLE IF EXISTS dbo.RecordFiles;
+DROP TABLE IF EXISTS dbo.Records;
+DROP TABLE IF EXISTS dbo.Items;
+DROP TABLE IF EXISTS dbo.Menus;
+DROP TABLE IF EXISTS dbo.OtpCodes;
+DROP TABLE IF EXISTS dbo.Users;
+");
+
             migrationBuilder.CreateTable(
                 name: "OtpCodes",
                 columns: table => new
