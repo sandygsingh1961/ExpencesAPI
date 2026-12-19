@@ -56,6 +56,9 @@ jobs:
           for v in AWS_REGION AWS_DEPLOY_ROLE_ARN INSTANCE_ID SSH_USER SSH_PRIVATE_KEY; do
             if [ -z "${!v}" ]; then echo "::error::$v is not set in GitHub"; missing=1; fi
           done
+          if [ -n "$INSTANCE_ID" ] && ! [[ "$INSTANCE_ID" =~ ^m?i-[0-9a-f]{8,17}$ ]]; then
+            echo "::error::INSTANCE_ID must look like i-0123456789abcdef0 (EC2 console > Instances > Instance ID), got: $INSTANCE_ID"; missing=1
+          fi
           exit $missing
 
       - uses: actions/download-artifact@v4
