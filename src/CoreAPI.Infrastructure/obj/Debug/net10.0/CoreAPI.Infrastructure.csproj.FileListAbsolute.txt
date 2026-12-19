@@ -36,3 +36,4 @@
 /home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Infrastructure/obj/Debug/net10.0/CoreAPI.Infrastructure.pdb
 /home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Infrastructure/obj/Debug/net10.0/CoreAPI.Infrastructure.genruntimeconfig.cache
 /home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Infrastructure/obj/Debug/net10.0/ref/CoreAPI.Infrastructure.dll
+/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Infrastructure/obj/Debug/net10.0/CoreAPI.Infrastructure.sourcelink.json

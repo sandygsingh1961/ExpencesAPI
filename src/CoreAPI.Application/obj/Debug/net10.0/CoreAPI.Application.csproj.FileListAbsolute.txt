@@ -28,3 +28,4 @@
 /home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Application/obj/Debug/net10.0/refint/CoreAPI.Application.dll
 /home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Application/obj/Debug/net10.0/CoreAPI.Application.pdb
 /home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Application/obj/Debug/net10.0/ref/CoreAPI.Application.dll
+/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Application/obj/Debug/net10.0/CoreAPI.Application.sourcelink.json
