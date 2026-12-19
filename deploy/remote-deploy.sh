@@ -4,6 +4,14 @@ set -euo pipefail
 SHA=$1; SRC=$2
 APP=/opt/spences; DATA=/var/lib/spences; REL=$APP/releases/$SHA; PORT=5100
 
+# Microsoft.Data.SqlClient (SQL Server) does not work in globalization-invariant mode, so the instance needs the ICU libraries.
+if ! ldconfig -p | grep -q libicuuc; then
+  if command -v dnf >/dev/null; then dnf install -y libicu
+  elif command -v yum >/dev/null; then yum install -y libicu
+  elif command -v apt-get >/dev/null; then apt-get update -y && apt-get install -y libicu-dev
+  fi
+fi
+
 id spences &>/dev/null || useradd --system --home-dir "$APP" --shell /usr/sbin/nologin spences
 mkdir -p "$APP/releases" "$DATA/Data" "$DATA/logs" /etc/spences
 chown -R spences:spences "$DATA"
@@ -19,7 +27,7 @@ chmod +x "$REL/CoreAPI.Api"
 cat > /etc/spences/base.env <<ENV
 ASPNETCORE_ENVIRONMENT=Production
 ASPNETCORE_URLS=http://0.0.0.0:$PORT
-DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
+DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=0
 ForwardedHeaders__TrustAll=true
 ENV
 [ -f /etc/spences/api.env ] || { echo "Missing /etc/spences/api.env (needs at least Jwt__Key). See deploy/README.md." >&2; exit 1; }
