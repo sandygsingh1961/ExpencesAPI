@@ -35,6 +35,7 @@ with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never
    Smtp__Username=you@gmail.com
    Smtp__Password=<app password>
    S3__BucketName=<image bucket>
+   ConnectionStrings__Default=Server=<host>,1433;Database=<db>;User Id=<user>;Password=<pw>;Encrypt=True;TrustServerCertificate=True
    S3__Region=ap-south-1
    ENV
    sudo chmod 600 /etc/spences/api.env
@@ -46,6 +47,6 @@ with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never
 ## Notes
 
 - App listens on `http://0.0.0.0:5100`. Put an ALB in front with health check `GET /health`, success codes `200-399`; allow port 5100 only from the ALB's security group.
-- SQLite (`Data/app.db`) and logs live in `/var/lib/spences` and survive deployments. SQLite means **one instance**; a deploy has a few seconds of downtime.
+- The database is SQL Server. Set `ConnectionStrings__Default` in `/etc/spences/api.env` (see step 4). Migrations run on startup (`Database:MigrateOnStartup`). Logs live in `/var/lib/spences` and survive deployments. A deploy has a few seconds of downtime.
 - Releases: `/opt/spences/releases/<sha>` (5 kept), `current` symlink. Logs: `journalctl -u spences-api`.
 - Manual rollback: `sudo ln -sfn /opt/spences/releases/<old> /opt/spences/current && sudo systemctl restart spences-api`.

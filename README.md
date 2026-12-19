@@ -24,7 +24,7 @@ Dependencies point inward: Api -> Infrastructure -> Application -> Domain.
 ```bash
 cd src/CoreAPI.Api
 dotnet user-secrets set Jwt:Key "<32+ random chars>"     # already set for this machine; prod: env var Jwt__Key
-dotnet run --launch-profile http                         # http://127.0.0.1:5100, creates Data/app.db
+dotnet run --launch-profile http                         # http://127.0.0.1:5100
 ```
 Frontend: `FrontEnd/Home/.env.local` has `VITE_API_URL=http://127.0.0.1:5100`; `npm run dev` proxies `/api` to it (same origin, no CORS).
 In Development the OTP is printed in the API log. Logs: console + `logs/api-YYYY-MM-DD.log` (14 days).
