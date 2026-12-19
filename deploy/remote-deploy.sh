@@ -4,6 +4,16 @@ set -euo pipefail
 SHA=$1; SRC=$2
 APP=/opt/spences; DATA=/var/lib/spences; REL=$APP/releases/$SHA; PORT=5100
 
+# Optional: the SQL Server connection string arrives on stdin (one line) and is stored in /etc/spences/api.env. Read it first, before anything else touches stdin.
+CS=""; [ -t 0 ] || IFS= read -r CS || true
+mkdir -p /etc/spences
+if [ -n "$CS" ]; then
+  umask 077
+  { grep -v '^ConnectionStrings__Default=' /etc/spences/api.env 2>/dev/null || true; printf 'ConnectionStrings__Default=%s\n' "$CS"; } > /etc/spences/api.env.new
+  mv /etc/spences/api.env.new /etc/spences/api.env
+  chmod 600 /etc/spences/api.env
+fi
+
 # Microsoft.Data.SqlClient (SQL Server) does not work in globalization-invariant mode, so the instance needs the ICU libraries.
 if ! ldconfig -p | grep -q libicuuc; then
   if command -v dnf >/dev/null; then dnf install -y libicu

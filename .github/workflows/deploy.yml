@@ -49,11 +49,12 @@ jobs:
       INSTANCE_ID: ${{ vars.INSTANCE_ID }}     # i-0123456789abcdef0 (the private instance)
       SSH_USER: ${{ vars.SSH_USER }}           # ec2-user (Amazon Linux) or ubuntu
       SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}   # a Secret, not a variable
+      CONNECTION_STRING: ${{ secrets.CONNECTION_STRING }}   # a Secret: the SQL Server connection string, written to /etc/spences/api.env on each deploy
     steps:
       - name: Check required settings
         run: |
           missing=0
-          for v in AWS_REGION AWS_DEPLOY_ROLE_ARN INSTANCE_ID SSH_USER SSH_PRIVATE_KEY; do
+          for v in AWS_REGION AWS_DEPLOY_ROLE_ARN INSTANCE_ID SSH_USER SSH_PRIVATE_KEY CONNECTION_STRING; do
             if [ -z "${!v}" ]; then echo "::error::$v is not set in GitHub"; missing=1; fi
           done
           if [ -n "$INSTANCE_ID" ] && ! [[ "$INSTANCE_ID" =~ ^m?i-[0-9a-f]{8,17}$ ]]; then
@@ -95,7 +96,8 @@ jobs:
         run: |
           SHA="$GITHUB_SHA"
           scp release.tar.gz target:/tmp/spences-$SHA.tar.gz
-          ssh target "set -euo pipefail
+          # The connection string goes over stdin (never on a command line) to remote-deploy.sh, which stores it in /etc/spences/api.env.
+          printf '%s\n' "$CONNECTION_STRING" | ssh target "set -euo pipefail
             rm -rf /tmp/spences-$SHA && mkdir -p /tmp/spences-$SHA
             tar -xzf /tmp/spences-$SHA.tar.gz -C /tmp/spences-$SHA
             sudo bash /tmp/spences-$SHA/deploy/remote-deploy.sh $SHA /tmp/spences-$SHA

@@ -13,6 +13,7 @@ with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never
 | GitHub variable | `INSTANCE_ID` | `i-0123456789abcdef0` |
 | GitHub variable | `SSH_USER` | `ec2-user` (Amazon Linux) / `ubuntu` |
 | GitHub **secret** | `SSH_PRIVATE_KEY` | private half of a deploy key (whole file, including BEGIN/END lines) |
+| GitHub **secret** | `CONNECTION_STRING` | SQL Server connection string; each deploy writes it to `/etc/spences/api.env` as `ConnectionStrings__Default` |
 | GitHub variable (optional) | `RUNTIME` | `linux-arm64` for Graviton; default `linux-x64` |
 
 ## One-time setup
