@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoreAPI.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+692851ea38e557bd6dbcaebc8f59ba7291a224d7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ebfbf587ab87ff1b975307a26df8bd77226cadd")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoreAPI.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoreAPI.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
