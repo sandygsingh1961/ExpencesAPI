@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoreAPI.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df55f9236cbb5307a63d36c83c2d7458e6e965af")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9baf16cd41e3c537c3d813c8227b95329bddf50b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoreAPI.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoreAPI.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
