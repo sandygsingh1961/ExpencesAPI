@@ -20,6 +20,15 @@ if [ ${#SETTINGS[@]} -gt 0 ]; then
   chmod 600 /etc/spences/api.env
 fi
 
+# The health check (and anyone testing on the box) calls the API as 127.0.0.1, so AllowedHosts must always include
+# the local names. Without them the host filter answers 400 and the release is judged unhealthy.
+if grep -q '^AllowedHosts=' /etc/spences/api.env 2>/dev/null; then
+  hosts=$(grep '^AllowedHosts=' /etc/spences/api.env | tail -1 | cut -d= -f2-)
+  for h in 127.0.0.1 localhost; do case ";$hosts;" in *";$h;"*) ;; *) hosts="$hosts;$h" ;; esac; done
+  { grep -v '^AllowedHosts=' /etc/spences/api.env || true; printf 'AllowedHosts=%s\n' "$hosts"; } > /etc/spences/api.env.new
+  mv /etc/spences/api.env.new /etc/spences/api.env; chmod 600 /etc/spences/api.env
+fi
+
 # Microsoft.Data.SqlClient (SQL Server) does not work in globalization-invariant mode, so the instance needs the ICU libraries.
 if ! ldconfig -p | grep -q libicuuc; then
   if command -v dnf >/dev/null; then dnf install -y libicu
