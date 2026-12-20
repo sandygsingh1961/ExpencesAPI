@@ -52,6 +52,7 @@ jobs:
       CONNECTION_STRING: ${{ secrets.CONNECTION_STRING }}   # a Secret: the SQL Server connection string, written to /etc/spences/api.env on each deploy
       # Optional app settings, also written to /etc/spences/api.env (a blank one is left as it is on the server):
       ALLOWED_HOSTS: ${{ vars.ALLOWED_HOSTS }}             # host names users type, e.g. 203.0.113.10 or app.example.com (semicolon separated)
+      ALLOW_INSECURE_COOKIE: ${{ vars.ALLOW_INSECURE_COOKIE }}   # 'true' only while the site is served over plain http (testing)
       SMTP_HOST: ${{ vars.SMTP_HOST }}                     # e.g. smtp.gmail.com
       SMTP_PORT: ${{ vars.SMTP_PORT }}                     # e.g. 587
       SMTP_FROM: ${{ vars.SMTP_FROM }}                     # sender address
@@ -109,6 +110,7 @@ jobs:
           {
             emit ConnectionStrings__Default "$CONNECTION_STRING"
             emit AllowedHosts "$ALLOWED_HOSTS"
+            emit Session__AllowInsecureCookie "$ALLOW_INSECURE_COOKIE"
             emit Smtp__Host "$SMTP_HOST"
             emit Smtp__Port "$SMTP_PORT"
             emit Smtp__From "$SMTP_FROM"

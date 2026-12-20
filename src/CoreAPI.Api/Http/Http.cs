@@ -12,15 +12,20 @@ public sealed class CurrentUser(IHttpContextAccessor accessor) : ICurrentUser
         ? id : throw new InvalidOperationException("No authenticated user.");
 }
 
-/// <summary>The login cookie: HttpOnly (script cannot read it), Secure outside development, SameSite=Strict.</summary>
-public sealed class SessionCookie(IWebHostEnvironment env)
+/// <summary>
+/// The login cookie: HttpOnly (script cannot read it), Secure outside development, SameSite=Strict.
+/// Browsers drop a Secure cookie on plain http, so a site served without HTTPS cannot stay signed in. Until HTTPS is set up,
+/// <c>Session:AllowInsecureCookie=true</c> (env var Session__AllowInsecureCookie) lets the cookie go out without Secure.
+/// Testing only: the cookie and the OTP codes then travel unencrypted. Leave it off once the site uses HTTPS.
+/// </summary>
+public sealed class SessionCookie(IWebHostEnvironment env, IConfiguration config)
 {
     public const string Name = "session";
 
     private CookieOptions Options(HttpContext ctx, DateTimeOffset? expires) => new()
     {
         HttpOnly = true,
-        Secure = !env.IsDevelopment() || ctx.Request.IsHttps,
+        Secure = !config.GetValue<bool>("Session:AllowInsecureCookie") && (!env.IsDevelopment() || ctx.Request.IsHttps),
         SameSite = SameSiteMode.Strict,
         Path = "/",
         Expires = expires,
