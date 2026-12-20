@@ -1,6 +1,7 @@
 using CoreAPI.Application.Common;
 using Microsoft.AspNetCore.Mvc;
 
+
 namespace CoreAPI.Api.Controllers;
 /// <summary>Turns service <see cref="Result"/>s into HTTP responses the app understands (ProblemDetails, with `errors` for fields).</summary>
 [ApiController]
