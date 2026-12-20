@@ -50,6 +50,14 @@ jobs:
       SSH_USER: ${{ vars.SSH_USER }}           # ec2-user (Amazon Linux) or ubuntu
       SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}   # a Secret, not a variable
       CONNECTION_STRING: ${{ secrets.CONNECTION_STRING }}   # a Secret: the SQL Server connection string, written to /etc/spences/api.env on each deploy
+      # Optional app settings, also written to /etc/spences/api.env (a blank one is left as it is on the server):
+      ALLOWED_HOSTS: ${{ vars.ALLOWED_HOSTS }}             # host names users type, e.g. 203.0.113.10 or app.example.com (semicolon separated)
+      SMTP_HOST: ${{ vars.SMTP_HOST }}                     # e.g. smtp.gmail.com
+      SMTP_PORT: ${{ vars.SMTP_PORT }}                     # e.g. 587
+      SMTP_FROM: ${{ vars.SMTP_FROM }}                     # sender address
+      SMTP_FROM_NAME: ${{ vars.SMTP_FROM_NAME }}           # e.g. Spences
+      SMTP_USERNAME: ${{ vars.SMTP_USERNAME }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}          # a Secret (Gmail: an app password)
     steps:
       - name: Check required settings
         run: |
@@ -96,8 +104,18 @@ jobs:
         run: |
           SHA="$GITHUB_SHA"
           scp release.tar.gz target:/tmp/spences-$SHA.tar.gz
-          # The connection string goes over stdin (never on a command line) to remote-deploy.sh, which stores it in /etc/spences/api.env.
-          printf '%s\n' "$CONNECTION_STRING" | ssh target "set -euo pipefail
+          # These settings go over stdin (never on a command line) to remote-deploy.sh, which stores them in /etc/spences/api.env.
+          emit() { if [ -n "$2" ]; then printf '%s=%s\n' "$1" "$2"; fi; }
+          {
+            emit ConnectionStrings__Default "$CONNECTION_STRING"
+            emit AllowedHosts "$ALLOWED_HOSTS"
+            emit Smtp__Host "$SMTP_HOST"
+            emit Smtp__Port "$SMTP_PORT"
+            emit Smtp__From "$SMTP_FROM"
+            emit Smtp__FromName "$SMTP_FROM_NAME"
+            emit Smtp__Username "$SMTP_USERNAME"
+            emit Smtp__Password "$SMTP_PASSWORD"
+          } | ssh target "set -euo pipefail
             rm -rf /tmp/spences-$SHA && mkdir -p /tmp/spences-$SHA
             tar -xzf /tmp/spences-$SHA.tar.gz -C /tmp/spences-$SHA
             sudo bash /tmp/spences-$SHA/deploy/remote-deploy.sh $SHA /tmp/spences-$SHA

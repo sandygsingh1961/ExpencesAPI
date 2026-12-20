@@ -4,13 +4,19 @@ set -euo pipefail
 SHA=$1; SRC=$2
 APP=/opt/spences; DATA=/var/lib/spences; REL=$APP/releases/$SHA; PORT=8080   # nginx on the web tier proxies /api/ to <this instance>:8080
 
-# Optional: the SQL Server connection string arrives on stdin (one line) and is stored in /etc/spences/api.env. Read it first, before anything else touches stdin.
-CS=""; [ -t 0 ] || IFS= read -r CS || true
+# Settings arrive on stdin as KEY=VALUE lines and are merged into /etc/spences/api.env (each key replaces its old line).
+# Read them first, before anything else touches stdin.
+SETTINGS=()
+if [ ! -t 0 ]; then while IFS= read -r line || [ -n "$line" ]; do [ -n "$line" ] && SETTINGS+=("$line"); done; fi
 mkdir -p /etc/spences
-if [ -n "$CS" ]; then
+if [ ${#SETTINGS[@]} -gt 0 ]; then
   umask 077
-  { grep -v '^ConnectionStrings__Default=' /etc/spences/api.env 2>/dev/null || true; printf 'ConnectionStrings__Default=%s\n' "$CS"; } > /etc/spences/api.env.new
-  mv /etc/spences/api.env.new /etc/spences/api.env
+  touch /etc/spences/api.env
+  for line in "${SETTINGS[@]}"; do
+    key=${line%%=*}
+    { grep -v "^${key}=" /etc/spences/api.env || true; printf '%s\n' "$line"; } > /etc/spences/api.env.new
+    mv /etc/spences/api.env.new /etc/spences/api.env
+  done
   chmod 600 /etc/spences/api.env
 fi
 
