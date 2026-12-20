@@ -47,7 +47,7 @@ with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never
 
 ## Notes
 
-- App listens on `http://0.0.0.0:5100`. Put an ALB in front with health check `GET /health`, success codes `200-399`; allow port 5100 only from the ALB's security group.
+- App listens on `http://0.0.0.0:8080`, the port the web tier's nginx proxies `/api/` to (`10.0.2.10:8080`). The deploy removes the placeholder Docker container named `api` that was provisioned on that port. Set `AllowedHosts` in `/etc/spences/api.env` to the host name users type, because nginx forwards the original `Host` header.
 - The database is SQL Server. Set `ConnectionStrings__Default` in `/etc/spences/api.env` (see step 4). Migrations run on startup (`Database:MigrateOnStartup`). Logs live in `/var/lib/spences` and survive deployments. A deploy has a few seconds of downtime.
 - Releases: `/opt/spences/releases/<sha>` (5 kept), `current` symlink. Logs: `journalctl -u spences-api`.
 - Manual rollback: `sudo ln -sfn /opt/spences/releases/<old> /opt/spences/current && sudo systemctl restart spences-api`.

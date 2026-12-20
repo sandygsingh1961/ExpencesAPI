@@ -2,7 +2,7 @@
 # Runs ON the instance as root (sudo). Usage: remote-deploy.sh <sha> <extracted-dir>
 set -euo pipefail
 SHA=$1; SRC=$2
-APP=/opt/spences; DATA=/var/lib/spences; REL=$APP/releases/$SHA; PORT=5100
+APP=/opt/spences; DATA=/var/lib/spences; REL=$APP/releases/$SHA; PORT=8080   # nginx on the web tier proxies /api/ to <this instance>:8080
 
 # Optional: the SQL Server connection string arrives on stdin (one line) and is stored in /etc/spences/api.env. Read it first, before anything else touches stdin.
 CS=""; [ -t 0 ] || IFS= read -r CS || true
@@ -49,6 +49,12 @@ systemctl daemon-reload; systemctl enable spences-api >/dev/null
 PREVIOUS=$(readlink -f "$APP/current" 2>/dev/null || true)
 switch() { ln -sfn "$1" "$APP/current.new"; mv -T "$APP/current.new" "$APP/current"; systemctl restart spences-api; }
 healthy() { for _ in $(seq 1 30); do curl -fsS -o /dev/null "http://127.0.0.1:$PORT/health" && return 0; sleep 2; done; return 1; }
+
+# The instance was first provisioned with a placeholder container (the Microsoft ASP.NET sample) on port 8080.
+# nginx sends /api/ there, so it would answer every call with 404 instead of reaching this API. Remove it.
+if command -v docker >/dev/null 2>&1 && docker ps -a --format '{{.Names}}' | grep -qx api; then
+  echo "Removing the placeholder 'api' container that holds port $PORT"; docker rm -f api >/dev/null
+fi
 
 switch "$REL"
 if healthy; then
