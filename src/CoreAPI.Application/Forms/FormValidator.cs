@@ -98,6 +98,10 @@ public sealed class FormValidator : IFormValidator
     }
 
     /// <summary>Returns an error message, or null and the writer for the cleaned value.</summary>
+    // What a browser date-and-time picker sends (seconds are optional); a plain date from older entries is accepted too.
+    private static readonly string[] DateTimeFormats =
+        ["yyyy-MM-ddTHH:mm", "yyyy-MM-ddTHH:mm:ss", "yyyy-MM-ddTHH:mm:ss.fff", "yyyy-MM-dd"];
+
     private static string? CheckField(FieldSchema f, JsonElement v, out Action<Utf8JsonWriter>? write, out decimal? number)
     {
         write = null; number = null;
@@ -119,6 +123,7 @@ public sealed class FormValidator : IFormValidator
         {
             "date" => !DateTime.TryParseExact(s, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out _),
             "month" => !DateTime.TryParseExact(s, "yyyy-MM", CultureInfo.InvariantCulture, DateTimeStyles.None, out _),
+            "datetime-local" => !DateTime.TryParseExact(s, DateTimeFormats, CultureInfo.InvariantCulture, DateTimeStyles.None, out _),
             "select" => f.Options is null || !f.Options.Contains(s, StringComparer.Ordinal),
             _ => false,
         };
@@ -126,6 +131,7 @@ public sealed class FormValidator : IFormValidator
         {
             "date" => $"{f.Label} must be a date (yyyy-MM-dd).",
             "month" => $"{f.Label} must be a month (yyyy-MM).",
+            "datetime-local" => $"{f.Label} must be a date and time (yyyy-MM-ddTHH:mm).",
             _ => $"{f.Label} must be one of: {string.Join(", ", f.Options ?? [])}.",
         };
         write = w => w.WriteStringValue(s);

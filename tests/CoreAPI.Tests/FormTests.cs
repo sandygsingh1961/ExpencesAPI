@@ -17,11 +17,31 @@ public class FormTests
     [Fact]
     public void Catalog_has_every_form_of_the_app()
     {
-        Assert.Equal(8, Catalog.Menus.Count);
+        Assert.Equal(10, Catalog.Menus.Count);
+        Assert.NotNull(Catalog.Resolve("shopping:orders"));
+        Assert.NotNull(Catalog.Resolve("wallet:ledger"));
         Assert.NotNull(Catalog.Resolve("home:vegetable"));
         Assert.NotNull(Catalog.Resolve("vehicle:two-wheeler:petrol"));
         Assert.NotNull(Catalog.Resolve("insurance:m-self:health"));
         Assert.NotNull(Catalog.Resolve("custom-1763200000000"));
+    }
+
+    [Fact]
+    public void Wallet_ledger_lines_and_dated_purchases_are_accepted()
+    {
+        var ledger = Catalog.Resolve("wallet:ledger")!;
+        Assert.True(Validator.Validate(ledger, Json("""{ "kind":"credit", "account":"bank", "amount":500, "note":"Money added" }""")).IsSuccess);
+        Assert.False(Validator.Validate(ledger, Json("""{ "kind":"loan", "account":"bank", "amount":5 }""")).IsSuccess);
+
+        var order = Catalog.Resolve("shopping:orders")!;
+        var ok = Validator.Validate(order, Json("""
+            { "category":"Groceries", "provider":"Milk", "source":"Blinkit", "buyDate":"2026-12-21T06:40", "amount":60,
+              "status":"Delivered", "mode":"UPI" }
+            """));
+        Assert.True(ok.IsSuccess, ok.Error?.Message);
+        Assert.False(Validator.Validate(order, Json("""
+            { "category":"Groceries", "provider":"Milk", "source":"Blinkit", "buyDate":"21/12/2026 06:40", "amount":60, "status":"Delivered" }
+            """)).IsSuccess);
     }
 
     [Theory]
