@@ -87,7 +87,9 @@ public sealed partial class ItemService(IAppDbContext db, ICurrentUser user, IFo
         var deleted = await Mine.Where(i => i.Menu == menu && i.Slug == id).ExecuteDeleteAsync(ct);
         if (deleted == 0) return Error.NotFound();
         var prefix = $"{menu}:{id}:";
+        var recordIds = await db.Records.Where(r => r.UserId == user.Id && r.Key.StartsWith(prefix)).Select(r => r.Id).ToListAsync(ct);
         var records = await db.Records.Where(r => r.UserId == user.Id && r.Key.StartsWith(prefix)).ExecuteDeleteAsync(ct);
+        await Records.WalletLedger.RefundAsync(db, user.Id, recordIds, ct);   // the item's purchases are gone: give the money back
         await tx.CommitAsync(ct);
         log.LogInformation("User {UserId} deleted item {Menu}/{Slug} and {Count} records", user.Id, menu, id, records);
         return Result.Success();

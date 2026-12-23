@@ -24,7 +24,10 @@ public static class DependencyInjection
         {
             services.AddOptions<SmtpOptions>().Bind(config.GetSection(SmtpOptions.Section)).ValidateDataAnnotations()
                 .Validate(o => !string.IsNullOrWhiteSpace(o.From), "Smtp:From is required.").ValidateOnStart();
-            services.AddSingleton<IOtpSender, SmtpOtpSender>();
+            services.AddSingleton<SmtpOtpSender>();
+            services.AddSingleton<BackgroundOtpSender>();                       // answers at once, sends in the background
+            services.AddSingleton<IOtpSender>(sp => sp.GetRequiredService<BackgroundOtpSender>());
+            services.AddHostedService(sp => sp.GetRequiredService<BackgroundOtpSender>());
         }
         else services.AddSingleton<IOtpSender, ConsoleOtpSender>();
 

@@ -71,13 +71,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -143,13 +149,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -215,13 +227,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -287,13 +305,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -359,13 +383,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -431,13 +461,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -503,13 +539,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -575,13 +617,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -647,13 +695,15 @@
      "key": "provider",
      "label": "Electricity Board",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Consumer No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "period",
@@ -720,13 +770,15 @@
      "key": "provider",
      "label": "Gas Agency",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Consumer No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "period",
@@ -787,13 +839,15 @@
      "key": "provider",
      "label": "Water Board",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Connection No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "period",
@@ -854,13 +908,15 @@
      "key": "provider",
      "label": "Provider",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Customer ID",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "period",
@@ -872,7 +928,8 @@
      "key": "plan",
      "label": "Plan",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -927,7 +984,8 @@
      "key": "provider",
      "label": "Operator / Provider",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
@@ -939,7 +997,8 @@
      "key": "plan",
      "label": "Plan / Pack",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "rechargeDate",
@@ -990,7 +1049,8 @@
      "key": "provider",
      "label": "Operator / Provider",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
@@ -1002,7 +1062,8 @@
      "key": "plan",
      "label": "Plan / Pack",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "rechargeDate",
@@ -1053,19 +1114,97 @@
      "key": "provider",
      "label": "Landlord",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Property / Flat",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "period",
      "label": "Billing Month",
      "type": "month",
      "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Bill Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "expiry",
+     "label": "Due Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "payment",
+     "label": "Payment Status",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Paid",
+      "Pending"
+     ]
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
+   "section": "other-bill",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Bill Name",
+     "type": "text",
+     "required": true,
+     "maxLength": 15
+    },
+    {
+     "key": "number",
+     "label": "Reference No",
+     "type": "text",
+     "required": true,
+     "maxLength": 15
+    },
+    {
+     "key": "period",
+     "label": "Billing Month",
+     "type": "month",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -1120,13 +1259,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Brand",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1183,13 +1328,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Brand",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1246,13 +1397,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Brand",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1309,13 +1466,19 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "number",
      "label": "Shop / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1374,6 +1537,98 @@
   },
   {
    "menu": "home",
+   "section": "other-household",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "category",
+     "label": "Type",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Repair",
+      "Decor",
+      "Tools",
+      "Garden",
+      "Pooja",
+      "Electrical",
+      "Plumbing",
+      "Other"
+     ]
+    },
+    {
+     "key": "number",
+     "label": "Shop / Brand",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "expiry",
+     "label": "Warranty Till",
+     "type": "datetime-local",
+     "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "home",
    "section": "maid",
    "perItem": false,
    "fields": [
@@ -1381,13 +1636,21 @@
      "key": "provider",
      "label": "Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Contact No",
      "type": "tel",
      "required": true
+    },
+    {
+     "key": "aadhaar",
+     "label": "Aadhaar No",
+     "type": "text",
+     "required": false,
+     "digits": 12
     },
     {
      "key": "period",
@@ -1448,13 +1711,21 @@
      "key": "provider",
      "label": "Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Contact No",
      "type": "tel",
      "required": true
+    },
+    {
+     "key": "aadhaar",
+     "label": "Aadhaar No",
+     "type": "text",
+     "required": false,
+     "digits": 12
     },
     {
      "key": "period",
@@ -1515,7 +1786,8 @@
      "key": "provider",
      "label": "Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
@@ -1582,7 +1854,8 @@
      "key": "provider",
      "label": "Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
@@ -1641,6 +1914,70 @@
    "rules": []
   },
   {
+   "menu": "home",
+   "section": "others-staff",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
    "menu": "travel",
    "section": "ola",
    "perItem": false,
@@ -1649,13 +1986,15 @@
      "key": "provider",
      "label": "Pickup Location",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Drop Location",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "tripDate",
@@ -1717,7 +2056,8 @@
      "key": "bookingId",
      "label": "Booking ID",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     }
    ],
    "uploads": [
@@ -1737,13 +2077,15 @@
      "key": "provider",
      "label": "Pickup Location",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Drop Location",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "tripDate",
@@ -1805,7 +2147,8 @@
      "key": "bookingId",
      "label": "Booking ID",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     }
    ],
    "uploads": [
@@ -1825,13 +2168,15 @@
      "key": "provider",
      "label": "Pickup Location",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Drop Location",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "tripDate",
@@ -1891,7 +2236,8 @@
      "key": "bookingId",
      "label": "Booking ID",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     }
    ],
    "uploads": [
@@ -1911,25 +2257,29 @@
      "key": "provider",
      "label": "From Station",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "To Station",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "trainName",
      "label": "Train Name / No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "pnr",
      "label": "PNR No",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "journeyDate",
@@ -2018,19 +2368,22 @@
      "key": "provider",
      "label": "From",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "To",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "operator",
      "label": "Bus Operator",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "journeyDate",
@@ -2066,7 +2419,8 @@
      "key": "ticketNo",
      "label": "Ticket No",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "payment",
@@ -2111,19 +2465,22 @@
      "key": "provider",
      "label": "Pickup Location",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Destination",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "agency",
      "label": "Agency / Driver",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "contact",
@@ -2210,31 +2567,36 @@
      "key": "provider",
      "label": "From (Airport)",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "To (Airport)",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "airline",
      "label": "Airline",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "flightNo",
      "label": "Flight No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "pnr",
      "label": "PNR No",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "travelDate",
@@ -2308,13 +2670,15 @@
      "key": "provider",
      "label": "Hotel Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "City",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "checkIn",
@@ -2369,7 +2733,8 @@
      "key": "bookingId",
      "label": "Booking ID",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     }
    ],
    "uploads": [
@@ -2389,13 +2754,15 @@
      "key": "provider",
      "label": "From",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "To",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "tripDate",
@@ -2456,6 +2823,253 @@
    "rules": []
   },
   {
+   "menu": "travel",
+   "section": "others",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "kitchen",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "category",
+     "label": "Kitchen Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Vegetable",
+      "Fruit",
+      "Rice",
+      "Dal",
+      "Aata",
+      "Milk & Dairy",
+      "Oil & Spices",
+      "Other"
+     ]
+    },
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Purchase Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "type": "select",
+     "required": true,
+     "options": [
+      "kg",
+      "g",
+      "Litre",
+      "ml",
+      "Dozen",
+      "Pieces",
+      "Packet"
+     ]
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "expenses",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "category",
+     "label": "Expense Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Kitchen",
+      "Farming",
+      "Cattle & Dairy",
+      "Labour",
+      "House & Repairs",
+      "Medical",
+      "Travel",
+      "Events & Festivals",
+      "Gifts",
+      "Bills",
+      "Other"
+     ]
+    },
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Expense Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "quantity",
+     "label": "Quantity",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
    "menu": "village",
    "section": "trip",
    "perItem": false,
@@ -2464,13 +3078,15 @@
      "key": "provider",
      "label": "From (City)",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "To (Village)",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "tripDate",
@@ -2541,13 +3157,15 @@
      "key": "provider",
      "label": "Sent To",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Purpose",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "sendDate",
@@ -2578,7 +3196,8 @@
      "key": "refNo",
      "label": "Reference / UTR No",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     }
    ],
    "uploads": [
@@ -2598,13 +3217,15 @@
      "key": "provider",
      "label": "Work / Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Field / Plot",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "workDate",
@@ -2671,13 +3292,15 @@
      "key": "provider",
      "label": "Crop",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Buyer / Mandi",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "saleDate",
@@ -2734,13 +3357,15 @@
      "key": "provider",
      "label": "Animal / Herd",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Vendor / Vet",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "workDate",
@@ -2799,7 +3424,8 @@
      "key": "provider",
      "label": "Worker Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
@@ -2811,7 +3437,8 @@
      "key": "work",
      "label": "Work Done",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "days",
@@ -2872,13 +3499,15 @@
      "key": "provider",
      "label": "Description",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Khata / Survey / Consumer No",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "category",
@@ -2948,13 +3577,15 @@
      "key": "provider",
      "label": "Document / Dues",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Reference No",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "category",
@@ -3012,63 +3643,6 @@
   },
   {
    "menu": "village",
-   "section": "medical",
-   "perItem": false,
-   "fields": [
-    {
-     "key": "provider",
-     "label": "Doctor / Clinic",
-     "type": "text",
-     "required": true
-    },
-    {
-     "key": "number",
-     "label": "Patient",
-     "type": "text",
-     "required": true
-    },
-    {
-     "key": "visitDate",
-     "label": "Date",
-     "type": "datetime-local",
-     "required": true
-    },
-    {
-     "key": "reason",
-     "label": "Reason / Diagnosis",
-     "type": "text",
-     "required": true
-    },
-    {
-     "key": "amount",
-     "label": "Amount (₹)",
-     "type": "number",
-     "required": true
-    },
-    {
-     "key": "mode",
-     "label": "Payment Mode",
-     "type": "select",
-     "required": false,
-     "options": [
-      "Cash",
-      "UPI",
-      "Credit Card",
-      "NetBanking",
-      "Cheque"
-     ]
-    }
-   ],
-   "uploads": [
-    {
-     "key": "document",
-     "multiple": false
-    }
-   ],
-   "rules": []
-  },
-  {
-   "menu": "village",
    "section": "events",
    "perItem": false,
    "fields": [
@@ -3076,13 +3650,15 @@
      "key": "provider",
      "label": "Event",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Family / Host",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "category",
@@ -3141,13 +3717,15 @@
      "key": "provider",
      "label": "Given To",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Occasion",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "giftDate",
@@ -3196,6 +3774,326 @@
    "rules": []
   },
   {
+   "menu": "village",
+   "section": "others-spend",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "others-trips",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "others-farm",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "others-house",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "village",
+   "section": "others-social",
+   "perItem": false,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
    "menu": "maintenance",
    "section": "electric",
    "perItem": true,
@@ -3204,13 +4102,15 @@
      "key": "provider",
      "label": "Electricity Board",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Consumer No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "period",
@@ -3277,13 +4177,15 @@
      "key": "provider",
      "label": "Gas Agency",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Consumer / Booking No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "booked",
@@ -3338,13 +4240,15 @@
      "key": "provider",
      "label": "Water Board",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Connection No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "period",
@@ -3405,13 +4309,15 @@
      "key": "provider",
      "label": "Society / Association",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Receipt No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "period",
@@ -3472,7 +4378,8 @@
      "key": "provider",
      "label": "Painter / Contractor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
@@ -3484,7 +4391,8 @@
      "key": "area",
      "label": "Area / Rooms Painted",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "workDate",
@@ -3539,7 +4447,8 @@
      "key": "provider",
      "label": "Technician / Vendor",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
@@ -3551,7 +4460,8 @@
      "key": "work",
      "label": "Work Done",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "workDate",
@@ -3598,6 +4508,70 @@
    "rules": []
   },
   {
+   "menu": "maintenance",
+   "section": "others",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
    "menu": "medical",
    "section": "visits",
    "perItem": true,
@@ -3606,13 +4580,15 @@
      "key": "provider",
      "label": "Doctor Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Clinic / Hospital",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "visitDate",
@@ -3624,7 +4600,8 @@
      "key": "diagnosis",
      "label": "Reason / Diagnosis",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -3637,6 +4614,19 @@
      "label": "Next Visit",
      "type": "datetime-local",
      "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -3656,19 +4646,22 @@
      "key": "provider",
      "label": "Medicine Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Dosage / Frequency",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "doctor",
      "label": "Prescribed By",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "start",
@@ -3687,6 +4680,19 @@
      "label": "Cost (₹)",
      "type": "number",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -3706,13 +4712,15 @@
      "key": "provider",
      "label": "Test Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Lab Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "testDate",
@@ -3724,13 +4732,27 @@
      "key": "result",
      "label": "Result / Remark",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "amount",
      "label": "Cost (₹)",
      "type": "number",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -3750,13 +4772,15 @@
      "key": "provider",
      "label": "Vaccine",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Dose",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "given",
@@ -3774,13 +4798,27 @@
      "key": "clinic",
      "label": "Clinic / Hospital",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "amount",
      "label": "Cost (₹)",
      "type": "number",
      "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -3800,13 +4838,15 @@
      "key": "provider",
      "label": "Hospital",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Bill No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "admitted",
@@ -3824,7 +4864,8 @@
      "key": "reason",
      "label": "Reason",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -3837,6 +4878,83 @@
      "label": "Insurance Claimed (₹)",
      "type": "number",
      "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "medical",
+   "section": "others",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -3856,13 +4974,15 @@
      "key": "provider",
      "label": "Insurance Company",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Policy No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "sumInsured",
@@ -3892,7 +5012,21 @@
      "key": "nominee",
      "label": "Nominee",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -3912,13 +5046,15 @@
      "key": "provider",
      "label": "Insurance Company",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Policy No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "sumInsured",
@@ -3948,7 +5084,21 @@
      "key": "nominee",
      "label": "Nominee",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -3968,13 +5118,15 @@
      "key": "provider",
      "label": "Insurance Company",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Policy No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "sumInsured",
@@ -4004,7 +5156,21 @@
      "key": "nominee",
      "label": "Nominee",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -4024,13 +5190,15 @@
      "key": "provider",
      "label": "Insurance Company",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Policy No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "sumInsured",
@@ -4049,6 +5217,19 @@
      "label": "Valid Till",
      "type": "datetime-local",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -4068,19 +5249,22 @@
      "key": "provider",
      "label": "Insurer / TPA",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Card No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "policyNo",
      "label": "Policy No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "expiry",
@@ -4092,13 +5276,15 @@
      "key": "helpline",
      "label": "Cashless Helpline",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "hospital",
      "label": "Preferred Network Hospital",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     }
    ],
    "uploads": [
@@ -4118,19 +5304,22 @@
      "key": "provider",
      "label": "Insurance Company",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Claim No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "hospital",
      "label": "Hospital",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "claimDate",
@@ -4173,6 +5362,70 @@
    "rules": []
   },
   {
+   "menu": "insurance",
+   "section": "others",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
    "menu": "education",
    "section": "fees",
    "perItem": true,
@@ -4181,7 +5434,8 @@
      "key": "title",
      "label": "Fee Type",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -4193,13 +5447,27 @@
      "key": "receipt",
      "label": "Receipt No",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "paidOn",
      "label": "Paid On",
      "type": "datetime-local",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -4219,7 +5487,8 @@
      "key": "title",
      "label": "Picnic Place",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -4232,9 +5501,27 @@
      "label": "Picnic Date",
      "type": "datetime-local",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
-   "uploads": [],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
    "rules": []
   },
   {
@@ -4246,7 +5533,10 @@
      "key": "title",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "quantity",
@@ -4265,9 +5555,27 @@
      "label": "Purchase Date",
      "type": "datetime-local",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
-   "uploads": [],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
    "rules": []
   },
   {
@@ -4279,13 +5587,15 @@
      "key": "title",
      "label": "Project Name",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "subject",
      "label": "Subject",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -4298,9 +5608,27 @@
      "label": "Submission Date",
      "type": "datetime-local",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
-   "uploads": [],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
    "rules": []
   },
   {
@@ -4312,13 +5640,15 @@
      "key": "title",
      "label": "Event / Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "role",
      "label": "Role / Costume",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -4331,9 +5661,160 @@
      "label": "Event Date",
      "type": "datetime-local",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
-   "uploads": [],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "education",
+   "section": "others",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "vehicle",
+   "section": "fastag",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "entry",
+     "label": "Entry Type",
+     "type": "select",
+     "required": true,
+     "options": [
+      "Recharge",
+      "Toll Paid"
+     ]
+    },
+    {
+     "key": "provider",
+     "label": "Toll Plaza / Bank",
+     "type": "text",
+     "required": true,
+     "maxLength": 15
+    },
+    {
+     "key": "number",
+     "label": "FASTag No",
+     "type": "text",
+     "required": true,
+     "maxLength": 15
+    },
+    {
+     "key": "tollDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "balance",
+     "label": "Balance After (₹)",
+     "type": "number",
+     "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
    "rules": []
   },
   {
@@ -4358,6 +5839,19 @@
      "label": "Petrol Liters (L)",
      "type": "number",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -4385,6 +5879,19 @@
      "type": "text",
      "required": false,
      "maxLength": 120
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -4415,12 +5922,29 @@
      "label": "Insurance Claim Amount (₹)",
      "type": "number",
      "required": false
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
     {
      "key": "images",
      "multiple": true
+    },
+    {
+     "key": "document",
+     "multiple": false
     }
    ],
    "rules": [
@@ -4440,13 +5964,15 @@
      "key": "provider",
      "label": "Insurance Company",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "number",
      "label": "Policy No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -4459,6 +5985,19 @@
      "label": "Valid Till",
      "type": "datetime-local",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -4478,7 +6017,8 @@
      "key": "number",
      "label": "Certificate No",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15
     },
     {
      "key": "amount",
@@ -4491,6 +6031,83 @@
      "label": "Valid Till",
      "type": "datetime-local",
      "required": true
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
+    }
+   ],
+   "uploads": [
+    {
+     "key": "document",
+     "multiple": false
+    }
+   ],
+   "rules": []
+  },
+  {
+   "menu": "vehicle",
+   "section": "others",
+   "perItem": true,
+   "fields": [
+    {
+     "key": "provider",
+     "label": "Item",
+     "type": "text",
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "number",
+     "label": "Shop / Vendor",
+     "type": "text",
+     "required": false,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
+    },
+    {
+     "key": "buyDate",
+     "label": "Date",
+     "type": "datetime-local",
+     "required": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "number",
+     "required": true
+    },
+    {
+     "key": "note",
+     "label": "Description",
+     "type": "text",
+     "required": false,
+     "maxLength": 15
+    },
+    {
+     "key": "mode",
+     "label": "Payment Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "Cash",
+      "UPI",
+      "Credit Card",
+      "NetBanking",
+      "Cheque"
+     ]
     }
    ],
    "uploads": [
@@ -4528,7 +6145,10 @@
      "key": "provider",
      "label": "Item",
      "type": "text",
-     "required": true
+     "required": true,
+     "maxLength": 15,
+     "minLength": 2,
+     "allowed": "\\p{L}\\p{N} ,/"
     },
     {
      "key": "source",
@@ -4559,7 +6179,8 @@
      "key": "number",
      "label": "Order ID / Bill No",
      "type": "text",
-     "required": false
+     "required": false,
+     "maxLength": 15
     },
     {
      "key": "buyDate",
@@ -4643,7 +6264,21 @@
      "key": "amount",
      "label": "Amount",
      "type": "number",
-     "required": true
+     "required": true,
+     "positive": true
+    },
+    {
+     "key": "mode",
+     "label": "Mode",
+     "type": "select",
+     "required": false,
+     "options": [
+      "UPI",
+      "NetBanking",
+      "Cheque",
+      "Card",
+      "Other"
+     ]
     },
     {
      "key": "note",

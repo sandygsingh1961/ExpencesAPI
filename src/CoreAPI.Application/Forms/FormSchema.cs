@@ -3,7 +3,12 @@ using System.Text.Json.Serialization;
 
 namespace CoreAPI.Application.Forms;
 
-public sealed record FieldSchema(string Key, string Label, string Type, bool Required, string[]? Options = null, int? MaxLength = null);
+/// <summary>
+/// One field of a form. MinLength / Allowed (a regex character-class body such as <c>\p{L}\p{N} ,/</c>) / Digits (exactly n digits)
+/// / Positive (a number above zero) are optional rules declared in the app's form definitions.
+/// </summary>
+public sealed record FieldSchema(string Key, string Label, string Type, bool Required, string[]? Options = null, int? MaxLength = null,
+    int? MinLength = null, string? Allowed = null, int? Digits = null, bool? Positive = null);
 public sealed record UploadSchema(string Key, bool Multiple);
 public sealed record RuleSchema(string Field, string NotAbove, string Message);
 

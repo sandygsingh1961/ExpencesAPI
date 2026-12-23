@@ -1,6 +1,8 @@
 using System.Buffers;
 using System.Globalization;
+using System.Collections.Concurrent;
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using CoreAPI.Application.Common;
 
 namespace CoreAPI.Application.Forms;
@@ -31,6 +33,7 @@ public sealed class FormValidator : IFormValidator
         {
             w.WriteStartObject();
             var numbers = new Dictionary<string, decimal>();
+            string? mode = null;
 
             foreach (var f in form.Fields)
             {
@@ -39,11 +42,14 @@ public sealed class FormValidator : IFormValidator
                 w.WritePropertyName(f.Key);
                 write!(w);
                 if (number is { } n) numbers[f.Key] = n;
+                if (f.Key == "mode" && v.ValueKind == JsonValueKind.String) mode = v.GetString()?.Trim();
             }
 
             foreach (var u in form.Uploads)
             {
                 if (!Present(data, u.Key, out var v)) continue;
+                // Paid in cash: there is nothing to prove, so no picture is accepted (payment screenshot, damage photos ...).
+                if (mode == "Cash") { Fail(u.Key, "No picture is accepted when the payment mode is Cash."); continue; }
                 var images = u.Multiple ? ReadList(v) : v.ValueKind == JsonValueKind.String ? [v.GetString()!] : null;
                 if (images is null) { Fail(u.Key, "Invalid upload."); continue; }
                 if (images.Count > (u.Multiple ? MaxImagesPerField : 1)) { Fail(u.Key, $"At most {MaxImagesPerField} images."); continue; }
@@ -86,22 +92,32 @@ public sealed class FormValidator : IFormValidator
         return list;
     }
 
+    private static bool LeadingZero(string t) => t.Length > 1 && t[0] == '0' && char.IsAsciiDigit(t[1]);
+
     private static bool TryNumber(JsonElement v, out decimal n)
     {
         n = 0;
         return v.ValueKind switch
         {
             JsonValueKind.Number => v.TryGetDecimal(out n),
-            JsonValueKind.String => decimal.TryParse(v.GetString(), NumberStyles.Number, CultureInfo.InvariantCulture, out n),
+            // Digits and an optional decimal point only: no thousands separator ("1,000"), exponent, sign or leading zero ("007").
+            JsonValueKind.String => v.GetString() is { } t && !LeadingZero(t)
+                && decimal.TryParse(t, NumberStyles.AllowDecimalPoint, CultureInfo.InvariantCulture, out n),
             _ => false,
         };
     }
 
-    /// <summary>Returns an error message, or null and the writer for the cleaned value.</summary>
+    private static readonly ConcurrentDictionary<string, Regex> AllowedPatterns = new();
+
+    /// <summary>The catalog's <c>allowed</c> value is the inside of a regex character class, as the app uses it. It is generated, not user input.</summary>
+    private static Regex AllowedChars(string allowed) => AllowedPatterns.GetOrAdd(allowed, a =>
+        new Regex($"^[{a}]*$", RegexOptions.CultureInvariant, TimeSpan.FromMilliseconds(100)));
+
     // What a browser date-and-time picker sends (seconds are optional); a plain date from older entries is accepted too.
     private static readonly string[] DateTimeFormats =
         ["yyyy-MM-ddTHH:mm", "yyyy-MM-ddTHH:mm:ss", "yyyy-MM-ddTHH:mm:ss.fff", "yyyy-MM-dd"];
 
+    /// <summary>Returns an error message, or null and the writer for the cleaned value.</summary>
     private static string? CheckField(FieldSchema f, JsonElement v, out Action<Utf8JsonWriter>? write, out decimal? number)
     {
         write = null; number = null;
@@ -109,6 +125,7 @@ public sealed class FormValidator : IFormValidator
         {
             if (!TryNumber(v, out var n)) return $"{f.Label} must be a number.";
             if (n < 0 || n > 1_000_000_000_000m) return $"{f.Label} must be zero or more.";
+            if ((f.Positive == true || f.Required) && n <= 0) return $"{f.Label} must be greater than 0.";   // an optional number may be 0
             number = n; write = w => w.WriteNumberValue(n);
             return null;
         }
@@ -118,6 +135,9 @@ public sealed class FormValidator : IFormValidator
         var max = f.MaxLength ?? (f.Type == "tel" ? 30 : DefaultTextLength);
         if (s.Length > max) return $"{f.Label} must be at most {max} characters.";
         if (s.Any(char.IsControl)) return $"{f.Label} contains invalid characters.";
+        if (f.Digits is { } d && (s.Length != d || !s.All(char.IsAsciiDigit))) return $"{f.Label} must be exactly {d} digits.";
+        if (f.MinLength is { } min && s.Length < min) return $"{f.Label} must be at least {min} characters.";
+        if (f.Allowed is { Length: > 0 } allowed && !AllowedChars(allowed).IsMatch(s)) return $"{f.Label} contains characters that are not allowed.";
 
         var bad = f.Type switch
         {

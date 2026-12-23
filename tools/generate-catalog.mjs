@@ -12,6 +12,10 @@ const field = (f) => ({
   key: f.key, label: f.label, type: f.type, required: !f.optional,
   ...(f.options && { options: f.options }),
   ...(f.maxLength && { maxLength: f.maxLength }),
+  ...(f.minLength && { minLength: f.minLength }),
+  ...(f.allowed && { allowed: f.allowed }),
+  ...(f.digits && { digits: f.digits }),
+  ...(f.positive && { positive: true }),
 });
 
 const schema = (menu, section, form, perItem) => ({
@@ -29,7 +33,8 @@ const LEDGER_FORM = {
   fields: [
     { key: 'kind', label: 'Type', type: 'select', options: ['debit', 'credit'] },
     { key: 'account', label: 'Account', type: 'select', options: ['bank', 'cash'] },
-    { key: 'amount', label: 'Amount', type: 'number' },
+    { key: 'amount', label: 'Amount', type: 'number', positive: true },
+    { key: 'mode', label: 'Mode', type: 'select', options: ['UPI', 'NetBanking', 'Cheque', 'Card', 'Other'], optional: true },
     { key: 'note', label: 'Note', type: 'text', optional: true, maxLength: 200 },
     { key: 'source', label: 'Source', type: 'text', optional: true, maxLength: 200 },
     { key: 'refId', label: 'Reference', type: 'text', optional: true, maxLength: 50 },

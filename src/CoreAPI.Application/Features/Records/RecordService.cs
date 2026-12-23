@@ -47,6 +47,10 @@ public sealed class RecordService(IAppDbContext db, ICurrentUser user, IFormCata
         if (!data.IsSuccess) return data.Error!;
         if (await Mine.CountAsync(r => r.Key == request.Key, ct) >= MaxEntriesPerForm) return Error.Conflict("Too many entries for this form.");
 
+        // One debit per purchase: a second one for the same refId would take the money twice.
+        if (request.Key == WalletLedger.Key && WalletLedger.DebitRef(data.Value.Value) is { } refId
+            && await HasDebitFor(refId, null, ct)) return Error.Conflict("This purchase is already debited from the wallet.");
+
         var entry = new RecordEntry { UserId = user.Id, Key = request.Key, DataJson = data.Value.Value };
         db.Records.Add(entry);
         await db.SaveChangesAsync(ct);
@@ -61,26 +65,48 @@ public sealed class RecordService(IAppDbContext db, ICurrentUser user, IFormCata
         var data = Check(entry.Key, request.Data);
         if (!data.IsSuccess) return data.Error!;
 
+        // A debit must not move to another purchase's refId either.
+        if (entry.Key == WalletLedger.Key && WalletLedger.DebitRef(data.Value.Value) is { } refId
+            && await HasDebitFor(refId, id, ct)) return Error.Conflict("This purchase is already debited from the wallet.");
+
+        await using var tx = await db.Database.BeginTransactionAsync(ct);
         entry.DataJson = data.Value.Value;
         await db.SaveChangesAsync(ct);
-        log.LogInformation("User {UserId} updated record {RecordId}", user.Id, id);
+        // The purchase was changed so that it no longer comes out of a balance (Pending, Credit Card, no amount ...): give the money back.
+        var refunded = !WalletLedger.Qualifies(entry.DataJson) ? await WalletLedger.RefundAsync(db, user.Id, [entry.Id], ct) : 0;
+        await tx.CommitAsync(ct);
+        log.LogInformation("User {UserId} updated record {RecordId}{Refund}", user.Id, id, refunded > 0 ? " and refunded its wallet debit" : "");
         return RecordDto.From(entry);
     }
 
     public async Task<Result> DeleteAsync(int id, CancellationToken ct)
     {
+        await using var tx = await db.Database.BeginTransactionAsync(ct);
         var deleted = await Mine.Where(r => r.Id == id).ExecuteDeleteAsync(ct);
         if (deleted == 0) return Error.NotFound();
-        log.LogInformation("User {UserId} deleted record {RecordId}", user.Id, id);
+        var refunded = await WalletLedger.RefundAsync(db, user.Id, [id], ct);   // the purchase is gone: give the money back
+        await tx.CommitAsync(ct);
+        log.LogInformation("User {UserId} deleted record {RecordId}{Refund}", user.Id, id, refunded > 0 ? " and refunded its wallet debit" : "");
         return Result.Success();
     }
 
     public async Task<Result> DeleteByKeyAsync(string key, CancellationToken ct)
     {
         if (!Patterns.KeyRegex().IsMatch(key)) return Error.Validation("Invalid key.");
+        await using var tx = await db.Database.BeginTransactionAsync(ct);
+        var ids = await Mine.Where(r => r.Key == key).Select(r => r.Id).ToListAsync(ct);
         var n = await Mine.Where(r => r.Key == key).ExecuteDeleteAsync(ct);
+        if (key != WalletLedger.Key) await WalletLedger.RefundAsync(db, user.Id, ids, ct);
+        await tx.CommitAsync(ct);
         log.LogInformation("User {UserId} deleted all {Count} records of {Key}", user.Id, n, key);
         return Result.Success();
+    }
+
+    private async Task<bool> HasDebitFor(string refId, int? exceptId, CancellationToken ct)
+    {
+        var lines = await Mine.AsNoTracking().Where(r => r.Key == WalletLedger.Key && r.Id != exceptId)
+            .Select(r => r.DataJson).ToListAsync(ct);
+        return lines.Any(j => WalletLedger.DebitRef(j) == refId);
     }
 
     private Result<RawJson> Check(string key, JsonElement data) =>

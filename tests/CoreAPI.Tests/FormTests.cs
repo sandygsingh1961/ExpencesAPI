@@ -74,7 +74,7 @@ public class FormTests
     public void Missing_required_and_bad_values_are_reported_per_field()
     {
         var form = Catalog.Resolve("home:vegetable")!;
-        var r = Validator.Validate(form, Json("""{ "number":"x", "buyDate":"12/11/2026", "quantity":-1, "unit":"tonne", "amount":"abc" }"""));
+        var r = Validator.Validate(form, Json("""{ "number":"Mandi", "buyDate":"12/11/2026", "quantity":-1, "unit":"tonne", "amount":"abc" }"""));
         Assert.False(r.IsSuccess);
         var f = r.Error!.Fields!;
         Assert.Contains("provider", f.Keys);   // required, missing

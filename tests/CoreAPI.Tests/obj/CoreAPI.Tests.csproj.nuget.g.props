@@ -22,5 +22,6 @@
   </ImportGroup>
   <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <Pkgxunit_analyzers Condition=" '$(Pkgxunit_analyzers)' == '' ">/home/sandy/.nuget/packages/xunit.analyzers/1.18.0</Pkgxunit_analyzers>
+    <PkgAWSSDK_S3 Condition=" '$(PkgAWSSDK_S3)' == '' ">/home/sandy/.nuget/packages/awssdk.s3/4.1.100.2</PkgAWSSDK_S3>
   </PropertyGroup>
 </Project>
