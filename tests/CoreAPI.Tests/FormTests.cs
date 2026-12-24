@@ -45,6 +45,16 @@ public class FormTests
     }
 
     [Theory]
+    [InlineData("दाल")]            // Hindi: letters plus vowel marks (category M)
+    [InlineData("चावल / आटा")]
+    public void Hindi_item_names_with_vowel_marks_are_accepted(string item)
+    {
+        var form = Catalog.Resolve("home:vegetable")!;
+        var r = Validator.Validate(form, Json($$"""{ "provider":"{{item}}", "number":"Mandi", "buyDate":"2026-12-22T09:00", "quantity":1, "unit":"kg", "amount":40, "mode":"UPI" }"""));
+        Assert.True(r.IsSuccess, r.Error?.Message);
+    }
+
+    [Theory]
     [InlineData("nope")]
     [InlineData("home:nope")]
     [InlineData("home:x:vegetable")]            // home has no items

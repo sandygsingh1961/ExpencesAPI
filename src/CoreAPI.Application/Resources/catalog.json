@@ -74,7 +74,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -83,7 +83,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -152,7 +152,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -161,7 +161,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -230,7 +230,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -239,7 +239,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -308,7 +308,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -317,7 +317,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -386,7 +386,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -395,7 +395,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -464,7 +464,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -473,7 +473,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -542,7 +542,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -551,7 +551,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -620,7 +620,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -629,7 +629,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1262,7 +1262,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -1271,7 +1271,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1331,7 +1331,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -1340,7 +1340,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1400,7 +1400,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -1409,7 +1409,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1469,7 +1469,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -1478,7 +1478,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1547,7 +1547,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "category",
@@ -1572,7 +1572,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -1925,7 +1925,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -1934,7 +1934,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -2834,7 +2834,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -2843,7 +2843,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -2914,7 +2914,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -2923,7 +2923,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -3011,7 +3011,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -3020,7 +3020,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -3785,7 +3785,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -3794,7 +3794,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -3849,7 +3849,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -3858,7 +3858,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -3913,7 +3913,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -3922,7 +3922,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -3977,7 +3977,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -3986,7 +3986,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -4041,7 +4041,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -4050,7 +4050,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -4519,7 +4519,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -4528,7 +4528,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -4913,7 +4913,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -4922,7 +4922,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -5373,7 +5373,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -5382,7 +5382,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -5536,7 +5536,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "quantity",
@@ -5696,7 +5696,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -5705,7 +5705,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -6066,7 +6066,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "number",
@@ -6075,7 +6075,7 @@
      "required": false,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "buyDate",
@@ -6148,7 +6148,7 @@
      "required": true,
      "maxLength": 15,
      "minLength": 2,
-     "allowed": "\\p{L}\\p{N} ,/"
+     "allowed": "\\p{L}\\p{M}\\p{N} ,/"
     },
     {
      "key": "source",
