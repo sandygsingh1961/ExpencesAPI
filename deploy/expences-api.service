@@ -1,23 +1,23 @@
 [Unit]
-Description=Spences API
+Description=Expences API
 After=network-online.target
 Wants=network-online.target
 
 [Service]
-User=spences
-WorkingDirectory=/opt/spences/current
-ExecStart=/opt/spences/current/CoreAPI.Api
-EnvironmentFile=/etc/spences/base.env
-EnvironmentFile=/etc/spences/api.env
+User=expences
+WorkingDirectory=/opt/expences/current
+ExecStart=/opt/expences/current/CoreAPI.Api
+EnvironmentFile=/etc/expences/base.env
+EnvironmentFile=/etc/expences/api.env
 Restart=always
 RestartSec=5
-SyslogIdentifier=spences-api
+SyslogIdentifier=expences-api
 KillSignal=SIGINT
 TimeoutStopSec=30
 NoNewPrivileges=true
 PrivateTmp=true
 ProtectSystem=full
-ReadWritePaths=/var/lib/spences
+ReadWritePaths=/var/lib/expences
 
 [Install]
 WantedBy=multi-user.target

@@ -52,7 +52,7 @@ public sealed class FakeStorage : IFileStorage
 }
 
 /// <summary>
-/// A real relational database for each test. SQLite in memory by default; set SPENCES_TEST_SQLSERVER to a SQL Server
+/// A real relational database for each test. SQLite in memory by default; set EXPENCES_TEST_SQLSERVER to a SQL Server
 /// connection string (e.g. "Server=localhost;User Id=sa;Password=...;TrustServerCertificate=True") to run every test on
 /// SQL Server instead (each test gets its own temporary database).
 /// </summary>
@@ -60,7 +60,7 @@ public sealed class TestDb : IDisposable
 {
     public static readonly FormCatalog Catalog = new();
     public static readonly FormValidator Validator = new();
-    private static readonly string? SqlServer = Environment.GetEnvironmentVariable("SPENCES_TEST_SQLSERVER");
+    private static readonly string? SqlServer = Environment.GetEnvironmentVariable("EXPENCES_TEST_SQLSERVER");
 
     private readonly SqliteConnection? _sqlite;
     private readonly string? _sqlServerDb;
@@ -81,7 +81,7 @@ public sealed class TestDb : IDisposable
         }
         else
         {
-            _sqlServerDb = "spences_test_" + Guid.NewGuid().ToString("N");
+            _sqlServerDb = "expences_test_" + Guid.NewGuid().ToString("N");
             builder.UseSqlServer(new Microsoft.Data.SqlClient.SqlConnectionStringBuilder(SqlServer) { InitialCatalog = _sqlServerDb }.ConnectionString);
         }
         _options = builder.Options;

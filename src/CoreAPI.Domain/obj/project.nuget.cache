@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "mbDuqKYUTsA=",
+  "dgSpecHash": "G2rRrcVKApw=",
   "success": true,
-  "projectFilePath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj",
+  "projectFilePath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

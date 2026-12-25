@@ -12,7 +12,7 @@ namespace CoreAPI.Tests;
 public class TransactionTests
 {
     private const string Veg = """{ "provider":"Tomato", "number":"Mandi", "buyDate":"2026-12-22T09:00", "quantity":2, "unit":"kg", "amount":80, "mode":"{0}" }""";
-    private static bool OnSqlServer => Environment.GetEnvironmentVariable("SPENCES_TEST_SQLSERVER") is not null;
+    private static bool OnSqlServer => Environment.GetEnvironmentVariable("EXPENCES_TEST_SQLSERVER") is not null;
 
     private static void LockLedger(TestDb t)
     {

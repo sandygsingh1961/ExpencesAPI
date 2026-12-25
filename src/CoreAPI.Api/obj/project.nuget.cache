@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "DmjVLOBwjdk=",
+  "dgSpecHash": "QHY7VhY0PbI=",
   "success": true,
-  "projectFilePath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Api/CoreAPI.Api.csproj",
+  "projectFilePath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Api/CoreAPI.Api.csproj",
   "expectedPackageFiles": [
     "/home/sandy/.nuget/packages/awssdk.core/4.1.100.2/awssdk.core.4.1.100.2.nupkg.sha512",
     "/home/sandy/.nuget/packages/awssdk.extensions.numerics/4.1.100/awssdk.extensions.numerics.4.1.100.nupkg.sha512",
@@ -76,9 +76,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
-      "projectPath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Api/CoreAPI.Api.csproj",
+      "projectPath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Api/CoreAPI.Api.csproj",
       "warningLevel": 1,
-      "filePath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Api/CoreAPI.Api.csproj",
+      "filePath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Api/CoreAPI.Api.csproj",
       "libraryId": "Microsoft.Bcl.Cryptography",
       "targetGraphs": [
         "net10.0"

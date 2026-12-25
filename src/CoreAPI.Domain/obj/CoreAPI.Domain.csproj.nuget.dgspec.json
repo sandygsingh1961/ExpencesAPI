@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj": {}
+    "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj": {}
   },
   "projects": {
-    "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj": {
+    "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj",
+        "projectUniqueName": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj",
         "projectName": "CoreAPI.Domain",
-        "projectPath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj",
+        "projectPath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj",
         "packagesPath": "/home/sandy/.nuget/packages/",
-        "outputPath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Domain/obj/",
+        "outputPath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Domain/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/sandy/.nuget/NuGet/NuGet.Config"

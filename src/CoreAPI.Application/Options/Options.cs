@@ -29,7 +29,7 @@ public sealed class SmtpOptions
     public string Username { get; set; } = "";
     public string Password { get; set; } = "";
     public string From { get; set; } = "";
-    public string FromName { get; set; } = "Spences";
+    public string FromName { get; set; } = "Expences";
     public bool UseStartTls { get; set; } = true;
 }
 

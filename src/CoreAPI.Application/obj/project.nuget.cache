@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "rXMrfZJec/0=",
+  "dgSpecHash": "XVKl5ZUVdac=",
   "success": true,
-  "projectFilePath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Application/CoreAPI.Application.csproj",
+  "projectFilePath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Application/CoreAPI.Application.csproj",
   "expectedPackageFiles": [
     "/home/sandy/.nuget/packages/microsoft.entityframeworkcore/10.0.16/microsoft.entityframeworkcore.10.0.16.nupkg.sha512",
     "/home/sandy/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.16/microsoft.entityframeworkcore.abstractions.10.0.16.nupkg.sha512",

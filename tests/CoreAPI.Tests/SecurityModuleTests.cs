@@ -10,7 +10,7 @@ namespace CoreAPI.Tests;
 /// <summary>Module: Security - JWT session token and the OTP hasher.</summary>
 public class SecurityModuleTests
 {
-    private static JwtOptions Jwt(int hours = 12) => new() { Key = new string('k', 40), Issuer = "spences", Audience = "app", SessionHours = hours };
+    private static JwtOptions Jwt(int hours = 12) => new() { Key = new string('k', 40), Issuer = "expences", Audience = "app", SessionHours = hours };
 
     [Fact]
     public void Token_carries_the_user_id_issuer_audience_and_expires_after_the_session_hours()
@@ -19,7 +19,7 @@ public class SecurityModuleTests
         var token = new TokenService(Options.Create(Jwt(12)), clock).Create(new User { Id = 42 });
         var jwt = new JwtSecurityTokenHandler().ReadJwtToken(token.Value);
         Assert.Equal("42", jwt.Claims.Single(c => c.Type == "uid").Value);
-        Assert.Equal(("spences", "app"), (jwt.Issuer, jwt.Audiences.Single()));
+        Assert.Equal(("expences", "app"), (jwt.Issuer, jwt.Audiences.Single()));
         Assert.Equal(clock.GetUtcNow().AddHours(12), token.ExpiresAt);
     }
 

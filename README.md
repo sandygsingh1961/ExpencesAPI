@@ -1,4 +1,4 @@
-# Spences API (.NET 10)
+# Expences API (.NET 10)
 
 Implements `API-DOCUMENT.md`: OTP login, records (every form), items (vehicles, flats, family, children) and menus.
 
@@ -52,8 +52,8 @@ Restart the API. In production use the same settings as environment variables (`
 
 ## SQL Server script
 
-`database/SpencesDb.sql` is a complete SQL Server schema: tables, indexes, functions, views and stored procedures. It can be run again safely.
-Run it in SSMS / Azure Data Studio, or: `sqlcmd -S <server> -E -i database/SpencesDb.sql`.
+`database/ExpencesDb.sql` is a complete SQL Server schema: tables, indexes, functions, views and stored procedures. It can be run again safely.
+Run it in SSMS / Azure Data Studio, or: `sqlcmd -S <server> -E -i database/ExpencesDb.sql`.
 The API currently stores data in SQLite through EF Core; the script is the SQL Server version of the same model (it is not used by the API until the data layer is pointed at SQL Server).
 
 ## Differences from API-DOCUMENT.md
@@ -68,7 +68,7 @@ The API currently stores data in SQLite through EF Core; the script is the SQL S
 SMTP settings (or another `IOtpSender`), HTTPS reverse proxy serving app and `/api`, `Jwt__Key` from a vault, pictures in blob storage, a shared DB instead of SQLite if you run more than one instance.
 
 
-cd /home/sandy/Project/Spences/CoreAPI/src/CoreAPI.Api
+cd /home/sandy/Project/Expences/CoreAPI/src/CoreAPI.Api
 
 
 

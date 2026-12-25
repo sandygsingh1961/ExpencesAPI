@@ -81,7 +81,7 @@ try
     app.UseAuthorization();
 
     if (app.Environment.IsDevelopment()) app.MapOpenApi().AllowAnonymous();
-    app.MapGet("/", () => Results.Ok(new { name = "Spences API", status = "running", health = "/health", openApi = app.Environment.IsDevelopment() ? "/openapi/v1.json" : null }))
+    app.MapGet("/", () => Results.Ok(new { name = "Expences API", status = "running", health = "/health", openApi = app.Environment.IsDevelopment() ? "/openapi/v1.json" : null }))
         .AllowAnonymous().ExcludeFromDescription();
     app.MapHealthChecks("/health").AllowAnonymous();
     app.MapControllers();

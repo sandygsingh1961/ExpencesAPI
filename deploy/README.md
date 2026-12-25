@@ -2,7 +2,7 @@
 
 Push to `main` -> GitHub Actions builds, tests, publishes (self-contained Linux) -> copies the archive **straight to the instance**
 with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never needs network access to the subnet) ->
-`remote-deploy.sh` switches the `current` symlink, restarts `spences-api` and checks `/health`; a failed check rolls back.
+`remote-deploy.sh` switches the `current` symlink, restarts `expences-api` and checks `/health`; a failed check rolls back.
 
 ## Details you must provide
 
@@ -13,9 +13,9 @@ with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never
 | GitHub variable | `INSTANCE_ID` | `i-0123456789abcdef0` |
 | GitHub variable | `SSH_USER` | `ec2-user` (Amazon Linux) / `ubuntu` |
 | GitHub **secret** | `SSH_PRIVATE_KEY` | private half of a deploy key (whole file, including BEGIN/END lines) |
-| GitHub variables (optional) | `ALLOWED_HOSTS`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_FROM`, `SMTP_FROM_NAME`, `SMTP_USERNAME` | written to `/etc/spences/api.env` on each deploy; blank ones are left as they are on the server |
+| GitHub variables (optional) | `ALLOWED_HOSTS`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_FROM`, `SMTP_FROM_NAME`, `SMTP_USERNAME` | written to `/etc/expences/api.env` on each deploy; blank ones are left as they are on the server |
 | GitHub **secret** (optional) | `SMTP_PASSWORD` | the SMTP password (Gmail: an app password) |
-| GitHub **secret** | `CONNECTION_STRING` | SQL Server connection string; each deploy writes it to `/etc/spences/api.env` as `ConnectionStrings__Default` |
+| GitHub **secret** | `CONNECTION_STRING` | SQL Server connection string; each deploy writes it to `/etc/expences/api.env` as `ConnectionStrings__Default` |
 | GitHub variable (optional) | `RUNTIME` | `linux-arm64` for Graviton; default `linux-x64` |
 
 ## One-time setup
@@ -30,7 +30,7 @@ with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never
    `arn:aws:ssm:*:*:document/AWS-StartSSHSession`; `ssm:TerminateSession` and `ssm:ResumeSession` on `arn:aws:ssm:*:*:session/${aws:userid}-*`.
 4. **Secrets file on the instance**, created once (never in GitHub):
    ```bash
-   sudo mkdir -p /etc/spences && sudo tee /etc/spences/api.env >/dev/null <<'ENV'
+   sudo mkdir -p /etc/expences && sudo tee /etc/expences/api.env >/dev/null <<'ENV'
    Jwt__Key=<32+ random characters>
    AllowedHosts=api.example.com
    Smtp__Host=smtp.gmail.com
@@ -41,7 +41,7 @@ with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never
    ConnectionStrings__Default=Server=<host>,1433;Database=<db>;User Id=<user>;Password=<pw>;Encrypt=True;TrustServerCertificate=True
    S3__Region=ap-south-1
    ENV
-   sudo chmod 600 /etc/spences/api.env
+   sudo chmod 600 /etc/expences/api.env
    ```
    `AllowedHosts` must list your real host names (the default only allows localhost). Image uploads still use S3: give the **instance role**
    `s3:PutObject/GetObject/DeleteObject` on `arn:aws:s3:::<image-bucket>/uploads/*`.
@@ -49,7 +49,7 @@ with `scp`, over SSH tunnelled through **SSM Session Manager** (the runner never
 
 ## Notes
 
-- App listens on `http://0.0.0.0:8080`, the port the web tier's nginx proxies `/api/` to (`10.0.2.10:8080`). The deploy removes the placeholder Docker container named `api` that was provisioned on that port. Set `AllowedHosts` in `/etc/spences/api.env` to the host name users type, because nginx forwards the original `Host` header.
-- The database is SQL Server. Set `ConnectionStrings__Default` in `/etc/spences/api.env` (see step 4). Migrations run on startup (`Database:MigrateOnStartup`). Logs live in `/var/lib/spences` and survive deployments. A deploy has a few seconds of downtime.
-- Releases: `/opt/spences/releases/<sha>` (5 kept), `current` symlink. Logs: `journalctl -u spences-api`.
-- Manual rollback: `sudo ln -sfn /opt/spences/releases/<old> /opt/spences/current && sudo systemctl restart spences-api`.
+- App listens on `http://0.0.0.0:8080`, the port the web tier's nginx proxies `/api/` to (`10.0.2.10:8080`). The deploy removes the placeholder Docker container named `api` that was provisioned on that port. Set `AllowedHosts` in `/etc/expences/api.env` to the host name users type, because nginx forwards the original `Host` header.
+- The database is SQL Server. Set `ConnectionStrings__Default` in `/etc/expences/api.env` (see step 4). Migrations run on startup (`Database:MigrateOnStartup`). Logs live in `/var/lib/expences` and survive deployments. A deploy has a few seconds of downtime.
+- Releases: `/opt/expences/releases/<sha>` (5 kept), `current` symlink. Logs: `journalctl -u expences-api`.
+- Manual rollback: `sudo ln -sfn /opt/expences/releases/<old> /opt/expences/current && sudo systemctl restart expences-api`.

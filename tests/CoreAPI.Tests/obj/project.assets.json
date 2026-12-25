@@ -3771,11 +3771,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/sandy/GlobalManagement/Spences/SpencesAPI/tests/CoreAPI.Tests/CoreAPI.Tests.csproj",
+      "projectUniqueName": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/tests/CoreAPI.Tests/CoreAPI.Tests.csproj",
       "projectName": "CoreAPI.Tests",
-      "projectPath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/tests/CoreAPI.Tests/CoreAPI.Tests.csproj",
+      "projectPath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/tests/CoreAPI.Tests/CoreAPI.Tests.csproj",
       "packagesPath": "/home/sandy/.nuget/packages/",
-      "outputPath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/tests/CoreAPI.Tests/obj/",
+      "outputPath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/tests/CoreAPI.Tests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/sandy/.nuget/NuGet/NuGet.Config"
@@ -3791,14 +3791,14 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Application/CoreAPI.Application.csproj": {
-              "projectPath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Application/CoreAPI.Application.csproj"
+            "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Application/CoreAPI.Application.csproj": {
+              "projectPath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Application/CoreAPI.Application.csproj"
             },
-            "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj": {
-              "projectPath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj"
+            "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj": {
+              "projectPath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Domain/CoreAPI.Domain.csproj"
             },
-            "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Infrastructure/CoreAPI.Infrastructure.csproj": {
-              "projectPath": "/home/sandy/GlobalManagement/Spences/SpencesAPI/src/CoreAPI.Infrastructure/CoreAPI.Infrastructure.csproj"
+            "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Infrastructure/CoreAPI.Infrastructure.csproj": {
+              "projectPath": "/home/sandy/GlobalManagement/Expences/ExpencesAPI/src/CoreAPI.Infrastructure/CoreAPI.Infrastructure.csproj"
             }
           }
         }

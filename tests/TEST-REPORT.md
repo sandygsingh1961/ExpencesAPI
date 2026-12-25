@@ -1,7 +1,7 @@
-# Spences API - database test report
+# Expences API - database test report
 
 Run: `dotnet test` (679 tests, ~10 s). Every test uses a real relational database: SQLite in memory by default, or SQL Server
-when `SPENCES_TEST_SQLSERVER` is set to a connection string (each test then creates and drops its own database).
+when `EXPENCES_TEST_SQLSERVER` is set to a connection string (each test then creates and drops its own database).
 Each test writes through the real service, then reads the rows back with a separate database context.
 
 | Module | Tests | Insert | Update | Delete | Validation | Result |
@@ -23,4 +23,4 @@ Each test writes through the real service, then reads the rows back with a separ
 
 All tests pass. The number rules that were failing are now enforced by `FormValidator` (required numbers above 0, digits and one decimal point only, no leading zeros).
 
-Not covered: sharing and Excel download (done in the browser, `SpencesApp/src/utils/xlsx.js`; the API has no such endpoint), HTTP controllers / middleware / cookies, S3 and SMTP themselves, and `deploy/new-features.sql` (SQL Server only).
+Not covered: sharing and Excel download (done in the browser, the app's `src/utils/xlsx.js`; the API has no such endpoint), HTTP controllers / middleware / cookies, S3 and SMTP themselves, and `deploy/new-features.sql` (SQL Server only).
